@@ -1,928 +1,2016 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Site Behavior Auditor 4.0.6\n"
+"Project-Id-Version: Site Behavior Auditor 4.5.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 21:50+0800\n"
-"PO-Revision-Date: 2026-05-03 21:55+0800\n"
+"POT-Creation-Date: 2026-12-22 11:20+0800\n"
+"PO-Revision-Date: 2026-12-22 11:20+0800\n"
 "Last-Translator: Stone\n"
 "Language-Team: English (US)\n"
 "Language: en_US\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: site-behavior-auditor\n"
 
+#: Site-Behavior-Auditor.php:3
 msgid "综合安全套件 (Site Behavior Auditor + Login Box + SMTP)"
 msgstr "Security Suite (Site Behavior Auditor + Login Box + SMTP)"
 
-msgid "集成站点全行为审计、iOS风格登录/注册/忘记密码面板。"
-msgstr "Integrated behavior audit, iOS-style Login/Register/Forgot Password panel."
+#: Site-Behavior-Auditor.php:4
+msgid "集成站点全行为审计、WAF 防护、iOS 风格登录/注册/忘记密码面板与 SMTP 邮件服务。"
+msgstr "Integrated site behavior auditing, WAF protection, iOS-style Login/Register/Forgot Password panel, and SMTP mail service."
 
+#: Site-Behavior-Auditor.php:81
 msgid "SBA 安全套件"
 msgstr "SBA Security Suite"
 
+#: Site-Behavior-Auditor.php:82
 msgid "未检测到官方 ip2region 类库，已自动降级为内置简化版（仅支持 IPv4 查询）。如需完整 IPv6 支持，请将官方类库放置于"
 msgstr "Official ip2region library not detected. Downgraded to built-in IPv4 version. For IPv6 support, place the library in"
 
-msgid "✔"
-msgstr "✔"
-
-msgid "物理级加白成功"
-msgstr "Hardware-level Whitelisting Success"
-
-msgid "识别到的真实公网 IP:"
-msgstr "Identified Public IP:"
-
-msgid "该地址已成功通过密钥验证并加入永久白名单。"
-msgstr "This address has passed key verification and joined the permanent whitelist."
-
-msgid "请点击下方按钮返回，拦截已解除。"
-msgstr "Click the button below to return; blocking has been lifted."
-
-msgid "返回首页"
-msgstr "Return to Home"
-
-msgid "XML-RPC 请求过多，IP 已被临时封锁"
-msgstr "Too many XML-RPC requests. IP temporarily blocked."
-
-msgid "XML-RPC 高危方法拦截"
-msgstr "XML-RPC High-risk method blocked"
-
-msgid "触碰隐藏蜜罐陷阱"
-msgstr "Triggered hidden honeypot trap"
-
-msgid "探测敏感文件: SQL"
-msgstr "Sensitive file probing: SQL"
-
-msgid "探测敏感文件: LOG"
-msgstr "Sensitive file probing: LOG"
-
-msgid "探测敏感文件: BAK"
-msgstr "Sensitive file probing: BAK"
-
-msgid "探测敏感文件: ENV"
-msgstr "Sensitive file probing: ENV"
-
-msgid "探测敏感文件: GIT"
-msgstr "Sensitive file probing: GIT"
-
-msgid "探测敏感文件: SVN"
-msgstr "Sensitive file probing: SVN"
-
-msgid "探测敏感文件: README"
-msgstr "Sensitive file probing: README"
-
-msgid "探测敏感文件: LICENSE"
-msgstr "Sensitive file probing: LICENSE"
-
-msgid "探测敏感文件: CONFIG"
-msgstr "Sensitive file probing: CONFIG"
-
-msgid "探测敏感文件: PHPINFO"
-msgstr "Sensitive file probing: PHPINFO"
-
-msgid "探测敏感文件: HTACCESS"
-msgstr "Sensitive file probing: HTACCESS"
-
-msgid "探测敏感文件: HTPASSWD"
-msgstr "Sensitive file probing: HTPASSWD"
-
-msgid "探测敏感文件: INI"
-msgstr "Sensitive file probing: INI"
-
-msgid "探测敏感文件: MAIL"
-msgstr "Sensitive file probing: MAIL"
-
-msgid "探测敏感文件: OPML"
-msgstr "Sensitive file probing: OPML"
-
-msgid "备份文件 (.bgbk)"
-msgstr "Backup File (.bgbk)"
-
-msgid "压缩包文件"
-msgstr "Archive File (zip/rar/7z)"
-
-msgid "数据库文件"
-msgstr "Database File (db/sqlite)"
-
-msgid "Docker Compose 配置"
-msgstr "Docker Compose Config"
-
-msgid "Dockerfile"
-msgstr "Dockerfile"
-
-msgid "IDE 配置目录"
-msgstr "IDE Config Dir"
-
-msgid "Node.js 项目文件"
-msgstr "Node.js Project File"
-
-msgid "WordPress 调试日志"
-msgstr "WordPress Debug Log"
-
-msgid "环境配置备份"
-msgstr "Environment Config Backup"
-
-msgid "编辑器临时文件"
-msgstr "Editor Temp File"
-
-msgid "自动备份文件"
-msgstr "Auto Backup File"
-
-msgid "敏感文件探测: %s"
-msgstr "Sensitive file probing: %s"
-
-msgid "非法路径探测: .env"
-msgstr "Illegal path probing: .env"
-
-msgid "非法路径探测: .git"
-msgstr "Illegal path probing: .git"
-
-msgid "非法路径探测: .sql"
-msgstr "Illegal path probing: .sql"
-
-msgid "非法路径探测: .ssh"
-msgstr "Illegal path probing: .ssh"
-
-msgid "非法路径探测: wp-config-bak"
-msgstr "Illegal path probing: wp-config-bak"
-
-msgid "非法路径探测: phpinfo"
-msgstr "Illegal path probing: phpinfo"
-
-msgid "非法路径探测: swp"
-msgstr "Illegal path probing: swp"
-
-msgid "非法路径探测: vscode"
-msgstr "Illegal path probing: vscode"
-
-msgid "非法路径探测: opml"
-msgstr "Illegal path probing: opml"
-
-msgid "非法路径探测: install"
-msgstr "Illegal path probing: install"
-
-msgid "非法路径探测: %s"
-msgstr "Illegal path probing: %s"
-
-msgid "自动化扫描: sqlmap"
-msgstr "Automated scan: sqlmap"
-
-msgid "自动化扫描: nmap"
-msgstr "Automated scan: nmap"
-
-msgid "自动化扫描: dirbuster"
-msgstr "Automated scan: dirbuster"
-
-msgid "自动化扫描: nikto"
-msgstr "Automated scan: nikto"
-
-msgid "自动化扫描: zgrab"
-msgstr "Automated scan: zgrab"
-
-msgid "自动化扫描: python"
-msgstr "Automated scan: python"
-
-msgid "自动化扫描: go-client"
-msgstr "Automated scan: go-client"
-
-msgid "自动化扫描: java"
-msgstr "Automated scan: java"
-
-msgid "自动化扫描: curl"
-msgstr "Automated scan: curl"
-
-msgid "自动化扫描: wget"
-msgstr "Automated scan: wget"
-
-msgid "自动化扫描: masscan"
-msgstr "Automated scan: masscan"
-
-msgid "自动化扫描: %s"
-msgstr "Automated scan: %s"
-
-msgid "恶意载荷注入（命令/SQL/XSS/文件包含）"
-msgstr "Malicious payload injection (RCE/SQLi/XSS/LFI)"
-
-msgid "物理封锁：入口禁用"
-msgstr "Physical Block: Entrance Disabled"
-
-msgid "物理封锁：未经授权"
-msgstr "Physical Block: Unauthorized"
-
-msgid "非法扫描参数拦截"
-msgstr "Illegal scanning parameter blocked"
-
-msgid "异常 URL 参数"
-msgstr "Abnormal URL parameter"
-
-msgid "数据探测: 敏感信息/内容抓取"
-msgstr "Data probing: Sensitive info/Content scraping"
-
-msgid "探测: filter注入"
-msgstr "Probing: filter injection"
-
-msgid "探测: orderby注入"
-msgstr "Probing: orderby injection"
-
-msgid "REST限制: 非法上下文"
-msgstr "REST limit: Illegal context"
-
-msgid "REST限制: 分页超限"
-msgstr "REST limit: Pagination exceeded"
-
-msgid "REST限制: 偏移超限"
-msgstr "REST limit: Offset exceeded"
-
-msgid "SSRF探测: OEmbed代理"
-msgstr "SSRF probing: OEmbed proxy"
-
-msgid "扫描: %s"
-msgstr "Scanning: %s"
-
-msgid "恶意载荷注入（静态资源）"
-msgstr "Malicious payload injection (Static resource)"
-
-msgid "访问速率异常"
-msgstr "Abnormal access rate (CC)"
-
-msgid "REST API 访问受限"
-msgstr "REST API access restricted"
-
-msgid "无权限访问此 API"
-msgstr "No permission to access this API"
-
-msgid "REST API 索引访问受限"
-msgstr "REST API index restricted"
-
-msgid "空字节注入攻击"
-msgstr "Null-byte Injection Attack"
-
-msgid "🛡️ SBA 拦截：%s"
-msgstr "🛡️ SBA Blocked: %s"
-
-msgid "Security Block"
-msgstr "Security Block"
-
-msgid "登录失败次数过多 (暴力破解防护)"
-msgstr "Too many login failures (Brute-force protection)"
-
-msgid "您的 IP 处于临时封禁期，请 15 分钟后再试。"
-msgstr "Your IP is temporarily banned. Try again in 15 minutes."
-
-msgid "尝试次数太多，请稍后再试。"
-msgstr "Too many attempts. Try again later."
-
-msgid "未知"
-msgstr "Unknown"
-
-msgid "暂无更多记录"
-msgstr "No more records"
-
-msgid "暂无拦截记录"
-msgstr "No blocked records"
-
-msgid "权限不足"
-msgstr "Permission Denied"
-
-msgid "暂无威胁数据"
-msgstr "No threat data"
-
-msgid "永久封禁"
-msgstr "Permanently Ban"
-
-msgid "无效的 IP 地址"
-msgstr "Invalid IP Address"
-
-msgid "此 IP 在白名单中，无法封禁"
-msgstr "This IP is whitelisted and cannot be banned."
-
-msgid "管理员手动封禁 IP: %s"
-msgstr "Admin Manually Banned IP: %s"
-
-msgid "IP %s 已被永久封禁"
-msgstr "IP %s has been permanently banned."
-
-msgid "暂无手动封禁的 IP。"
-msgstr "No manually banned IPs."
-
-msgid "IP 地址"
-msgstr "IP Address"
-
-msgid "操作"
-msgstr "Action"
-
-msgid "解除封禁"
-msgstr "Unban"
-
-msgid "历史数据对账完成！共同步 %d 条记录"
-msgstr "Historical data sync complete! %d records synced."
-
-msgid "对账失败，请检查数据库。"
-msgstr "Sync failed. Please check the database."
-
-msgid "IP %s 已解除封禁"
-msgstr "IP %s has been unbanned."
-
-msgid "未在封禁列表中找到该 IP"
-msgstr "IP not found in ban list."
-
-msgid "您的 IP 已被永久封禁。如有疑问，请联系管理员。"
-msgstr "Your IP has been permanently banned. Contact admin for details."
-
-msgid "安全提醒"
-msgstr "Security Alert"
-
-msgid "IP: %s\n失败次数: %d\n封禁至: %s"
-msgstr "IP: %s\nFailed Attempts: %d\nBanned Until: %s"
-
-msgid "密码重置链接已发送到您的邮箱，请查收。"
-msgstr "Reset link sent to your email. Please check."
-
-msgid "密码修改成功，请使用新密码登录。"
-msgstr "Password changed. Use your new password to login."
-
-msgid "账号激活成功，请登录。"
-msgstr "Account activated. Please login."
-
-msgid "欢迎回来"
-msgstr "Welcome Back"
-
-msgid "控制台"
-msgstr "Dashboard"
-
-msgid "个人资料"
-msgstr "Profile"
-
-msgid "注销"
-msgstr "Logout"
-
-msgid "登录"
-msgstr "Login"
-
-msgid "注册"
-msgstr "Register"
-
-msgid "忘记密码"
-msgstr "Forgot Password"
-
-msgid "用户名或邮箱"
-msgstr "Username or Email"
-
-msgid "密码"
-msgstr "Password"
-
-msgid "记住我"
-msgstr "Remember Me"
-
-msgid "验证码"
-msgstr "Captcha"
-
-msgid "用户名"
-msgstr "Username"
-
-msgid "邮箱"
-msgstr "Email"
-
-msgid "确认密码"
-msgstr "Confirm Password"
-
-msgid "发送重置链接"
-msgstr "Send Reset Link"
-
-msgid "登录中..."
-msgstr "Logging in..."
-
-msgid "注册中..."
-msgstr "Registering..."
-
-msgid "发送中..."
-msgstr "Sending..."
-
-msgid "两次输入的密码不一致。"
-msgstr "Passwords do not match."
-
-msgid "密码必须至少8位，且包含字母和数字。"
-msgstr "Must be 8+ chars with letters & numbers."
-
-msgid "请先填写验证码。"
-msgstr "Please enter captcha first."
-
-msgid "网络错误，请稍后重试。"
-msgstr "Network error. Try again later."
-
-msgid "验证码："
-msgstr "Captcha: "
-
-msgid "登录成功"
-msgstr "Login Success"
-
-msgid "注册成功，请查收激活邮件。"
-msgstr "Registration successful. Please check activation email."
-
-msgid "重置链接已发送至您的邮箱。"
-msgstr "Reset link has been sent to your email."
-
-msgid "由于多次失败，您的IP已被封禁24小时。"
-msgstr "IP banned for 24 hours due to multiple failures."
-
-msgid "操作过于频繁，请稍后再试。"
-msgstr "Too frequent operations. Try again later."
-
-msgid "验证码错误"
-msgstr "Invalid Captcha"
-
-msgid "所有字段都不能为空。"
-msgstr "All fields are required."
-
-msgid "用户名已存在。"
-msgstr "Username already exists."
-
-msgid "邮箱已被注册。"
-msgstr "Email already registered."
-
-msgid "邮件发送失败，请联系管理员。"
-msgstr "Mail delivery failed. Contact admin."
-
-msgid "用户名或邮箱未注册。"
-msgstr "Username or Email not registered."
-
-msgid "无法生成重置链接，请稍后重试。"
-msgstr "Cannot generate reset link. Try later."
-
-msgid "账号尚未激活，请查收激活邮件。"
-msgstr "Account not activated. Check your email."
-
-msgid "请激活您的账号 - %s"
-msgstr "Activate your account - %s"
-
-msgid "您好 %s,\n\n请点击以下链接激活您的账号（链接24小时内有效）：\n%s\n\n如果没有注册过，请忽略此邮件。"
-msgstr "Hello %s,\n\nPlease click the link below to activate (valid for 24h):\n%s\n\nIf you did not register, ignore this."
-
-msgid "重置密码"
-msgstr "Reset Password"
-
-msgid "请点击以下链接重置密码（链接24小时内有效）：\n%s"
-msgstr "Click link below to reset (valid for 24h):\n%s"
-
-msgid "激活链接无效或已使用。"
-msgstr "Activation link invalid or already used."
-
-msgid "激活失败"
-msgstr "Activation Failed"
-
-msgid "激活码不正确。"
-msgstr "Incorrect activation key."
-
-msgid "全行为审计"
-msgstr "Behavior Audit"
-
+#: Site-Behavior-Auditor.php:89
+msgid "SBA 安全提示"
+msgstr "SBA Security Tip"
+
+#: Site-Behavior-Auditor.php:90
+msgid "您已启用登录入口物理封锁，但尚未设置「应急密钥」。强烈建议前往"
+msgstr "Login entrance lock is enabled, but no Emergency Key is configured yet. Please go to"
+
+#: Site-Behavior-Auditor.php:91 Site-Behavior-Auditor.php:103 Site-Behavior-Auditor.php:4519 Site-Behavior-Auditor.php:4807
 msgid "防御设置"
 msgstr "Security Settings"
 
-msgid "威胁排行榜"
-msgstr "Threat Ranking"
+#: Site-Behavior-Auditor.php:92
+msgid "生成应急密钥并确认已添加 [sba_login_box] 登录面板，以防 IP 变动导致无法登录。"
+msgstr "to generate an Emergency Key and ensure the [sba_login_box] login form is deployed, preventing lockouts if your IP changes."
 
-msgid "SMTP 邮件"
-msgstr "SMTP Mail"
+#: Site-Behavior-Auditor.php:101
+msgid "SBA Docker / 反代配置提醒"
+msgstr "SBA Docker / Reverse Proxy Notice"
 
-msgid "当前在线:"
-msgstr "Online Now:"
+#: Site-Behavior-Auditor.php:102
+msgid "检测到服务器位于容器/反向代理之后（REMOTE_ADDR 为内网 IP %s 且存在代理转发头），但当前「IP 信任来源」仍为 REMOTE_ADDR。请尽快前往"
+msgstr "Server appears to be behind a container/reverse proxy (REMOTE_ADDR is internal IP %s with proxy headers present), but IP Trust Source is still REMOTE_ADDR. Please go to"
 
-msgid "今日 (%s) UV:"
-msgstr "Today (%s) UV:"
+#: Site-Behavior-Auditor.php:104
+msgid "切换为 Cloudflare 或 Nginx 转发，以便准确识别公网访客真实 IP。"
+msgstr "and switch to Cloudflare or Nginx forwarding to accurately detect real public visitor IPs."
 
-msgid "今日 (%s) PV:"
-msgstr "Today (%s) PV:"
+#: Site-Behavior-Auditor.php:142
+msgid "每 5 分钟 (SBA 异步刷库)"
+msgstr "Every 5 Minutes (SBA Async Flush)"
 
-msgid "今日 (%s) 拦截:"
-msgstr "Today (%s) Blocked:"
+#: Site-Behavior-Auditor.php:1018 Site-Behavior-Auditor.php:1026
+msgid "空字节注入攻击"
+msgstr "Null-byte Injection Attack"
 
-msgid "📈 30天访问趋势"
-msgstr "📈 30-Day Traffic Trend"
+#: Site-Behavior-Auditor.php:1195
+msgid "REST API 访问受限"
+msgstr "REST API access restricted"
 
-msgid "📊 30天审计详表"
-msgstr "📊 30-Day Audit Table"
+#: Site-Behavior-Auditor.php:1228
+msgid "匿名访客"
+msgstr "Anonymous Visitor"
 
-msgid "日期"
-msgstr "Date"
+#: Site-Behavior-Auditor.php:1616 Site-Behavior-Auditor.php:1631
+msgid "🛡️ SBA 拦截：%s"
+msgstr "🛡️ SBA Blocked: %s"
 
-msgid "UV (人)"
-msgstr "UV (People)"
+#: Site-Behavior-Auditor.php:1632
+msgid "Security Block"
+msgstr "Security Block"
 
-msgid "PV (次)"
-msgstr "PV (Hits)"
+#: Site-Behavior-Auditor.php:2113 Site-Behavior-Auditor.php:2116
+msgid "您的 IP 已被永久封禁。如有疑问，请联系管理员。"
+msgstr "Your IP has been permanently banned. Contact admin for details."
 
-msgid "拦截 (次)"
-msgstr "Blocked (Times)"
+#: Site-Behavior-Auditor.php:2117
+msgid "Access Denied"
+msgstr "Access Denied"
 
-msgid "深度"
-msgstr "Depth"
+#: Site-Behavior-Auditor.php:2125 Site-Behavior-Auditor.php:2128
+msgid "尝试次数太多，请稍后再试。"
+msgstr "Too many attempts. Try again later."
 
-msgid "👣 访客轨迹 (%s)"
-msgstr "👣 Visitor Tracks (%s)"
+#: Site-Behavior-Auditor.php:2129
+msgid "Too Many Requests"
+msgstr "Too Many Requests"
 
+#: Site-Behavior-Auditor.php:2179
+msgid "XML-RPC 请求过多，IP 已被临时封锁"
+msgstr "Too many XML-RPC requests. IP temporarily blocked."
+
+#: Site-Behavior-Auditor.php:2186
+msgid "XML-RPC 高危方法拦截"
+msgstr "XML-RPC High-risk method blocked"
+
+#: Site-Behavior-Auditor.php:2208
+msgid "物理封锁：入口禁用"
+msgstr "Physical Block: Entrance Disabled"
+
+#: Site-Behavior-Auditor.php:2214
+msgid "非法扫描参数拦截"
+msgstr "Illegal scanning parameter blocked"
+
+#: Site-Behavior-Auditor.php:2217
+msgid "异常 URL 参数"
+msgstr "Abnormal URL parameter"
+
+#: Site-Behavior-Auditor.php:2232
+msgid "物理封锁：未经授权"
+msgstr "Physical Block: Unauthorized"
+
+#: Site-Behavior-Auditor.php:2257
+msgid "路径穿越攻击 (Directory Traversal)"
+msgstr "Directory Traversal Attack"
+
+#: Site-Behavior-Auditor.php:2261
+msgid "探测敏感文件: SQL"
+msgstr "Sensitive file probing: SQL"
+
+#: Site-Behavior-Auditor.php:2262
+msgid "探测敏感文件: LOG"
+msgstr "Sensitive file probing: LOG"
+
+#: Site-Behavior-Auditor.php:2263
+msgid "探测敏感文件: BAK"
+msgstr "Sensitive file probing: BAK"
+
+#: Site-Behavior-Auditor.php:2264
+msgid "探测敏感文件: ENV"
+msgstr "Sensitive file probing: ENV"
+
+#: Site-Behavior-Auditor.php:2265
+msgid "环境配置备份"
+msgstr "Environment Config Backup"
+
+#: Site-Behavior-Auditor.php:2266
+msgid "探测敏感文件: GIT"
+msgstr "Sensitive file probing: GIT"
+
+#: Site-Behavior-Auditor.php:2267
+msgid "探测敏感文件: SVN"
+msgstr "Sensitive file probing: SVN"
+
+#: Site-Behavior-Auditor.php:2268
+msgid "探测敏感文件: SSH"
+msgstr "Sensitive file probing: SSH"
+
+#: Site-Behavior-Auditor.php:2269
+msgid "探测敏感文件: AWS 凭证"
+msgstr "Sensitive file probing: AWS Credentials"
+
+#: Site-Behavior-Auditor.php:2270
+msgid "探测敏感文件: K8s 配置"
+msgstr "Sensitive file probing: K8s Config"
+
+#: Site-Behavior-Auditor.php:2271
+msgid "探测敏感文件: DS_Store"
+msgstr "Sensitive file probing: DS_Store"
+
+#: Site-Behavior-Auditor.php:2272
+msgid "探测敏感文件: user.ini"
+msgstr "Sensitive file probing: user.ini"
+
+#: Site-Behavior-Auditor.php:2273
+msgid "探测敏感文件: web.config"
+msgstr "Sensitive file probing: web.config"
+
+#: Site-Behavior-Auditor.php:2274
+msgid "探测敏感文件: SFTP 配置"
+msgstr "Sensitive file probing: SFTP Config"
+
+#: Site-Behavior-Auditor.php:2275
+msgid "探测敏感文件: SSH 私钥"
+msgstr "Sensitive file probing: SSH Private Key"
+
+#: Site-Behavior-Auditor.php:2276
+msgid "框架漏洞扫描: PHPUnit"
+msgstr "Framework exploit scan: PHPUnit"
+
+#: Site-Behavior-Auditor.php:2277
+msgid "框架漏洞扫描: Actuator"
+msgstr "Framework exploit scan: Actuator"
+
+#: Site-Behavior-Auditor.php:2278
+msgid "探测敏感文件: WLWManifest"
+msgstr "Sensitive file probing: WLWManifest"
+
+#: Site-Behavior-Auditor.php:2279
+msgid "探测敏感文件: README"
+msgstr "Sensitive file probing: README"
+
+#: Site-Behavior-Auditor.php:2280
+msgid "探测敏感文件: LICENSE"
+msgstr "Sensitive file probing: LICENSE"
+
+#: Site-Behavior-Auditor.php:2281
+msgid "探测敏感文件: CONFIG"
+msgstr "Sensitive file probing: CONFIG"
+
+#: Site-Behavior-Auditor.php:2282
+msgid "探测敏感文件: CONFIG 备份"
+msgstr "Sensitive file probing: CONFIG Backup"
+
+#: Site-Behavior-Auditor.php:2283
+msgid "探测敏感文件: PHPINFO"
+msgstr "Sensitive file probing: PHPINFO"
+
+#: Site-Behavior-Auditor.php:2284
+msgid "探测敏感文件: HTACCESS"
+msgstr "Sensitive file probing: HTACCESS"
+
+#: Site-Behavior-Auditor.php:2285
+msgid "探测敏感文件: HTPASSWD"
+msgstr "Sensitive file probing: HTPASSWD"
+
+#: Site-Behavior-Auditor.php:2286
+msgid "探测敏感文件: INI"
+msgstr "Sensitive file probing: INI"
+
+#: Site-Behavior-Auditor.php:2287
+msgid "探测敏感文件: MAIL"
+msgstr "Sensitive file probing: MAIL"
+
+#: Site-Behavior-Auditor.php:2288
+msgid "探测敏感文件: OPML"
+msgstr "Sensitive file probing: OPML"
+
+#: Site-Behavior-Auditor.php:2289
+msgid "非法路径探测: /wp-admin/install.php"
+msgstr "Illegal path probing: /wp-admin/install.php"
+
+#: Site-Behavior-Auditor.php:2290
+msgid "备份文件 (.bgbk)"
+msgstr "Backup File (.bgbk)"
+
+#: Site-Behavior-Auditor.php:2291
+msgid "数据库文件"
+msgstr "Database File (db/sqlite)"
+
+#: Site-Behavior-Auditor.php:2292
+msgid "Docker Compose 配置"
+msgstr "Docker Compose Config"
+
+#: Site-Behavior-Auditor.php:2293
+msgid "Dockerfile"
+msgstr "Dockerfile"
+
+#: Site-Behavior-Auditor.php:2294
+msgid "IDE 配置目录"
+msgstr "IDE Config Dir"
+
+#: Site-Behavior-Auditor.php:2295
+msgid "项目配置文件探测"
+msgstr "Project config file probing"
+
+#: Site-Behavior-Auditor.php:2296
+msgid "WordPress 调试日志"
+msgstr "WordPress Debug Log"
+
+#: Site-Behavior-Auditor.php:2297
+msgid "编辑器临时文件"
+msgstr "Editor Temp File"
+
+#: Site-Behavior-Auditor.php:2298
+msgid "自动备份文件"
+msgstr "Auto Backup File"
+
+#: Site-Behavior-Auditor.php:2308
+msgid "压缩包文件"
+msgstr "Archive File (zip/rar/7z)"
+
+#: Site-Behavior-Auditor.php:2315
+msgid "非法路径探测: %s"
+msgstr "Illegal path probing: %s"
+
+#: Site-Behavior-Auditor.php:2322
+msgid "恶意载荷注入（静态资源）"
+msgstr "Malicious payload injection (Static resource)"
+
+#: Site-Behavior-Auditor.php:2337
+msgid "触碰隐藏蜜罐陷阱"
+msgstr "Triggered hidden honeypot trap"
+
+#: Site-Behavior-Auditor.php:2346
+msgid "自动化扫描: %s"
+msgstr "Automated scan: %s"
+
+#: Site-Behavior-Auditor.php:2353
+msgid "恶意载荷注入（命令/SQL/XSS/文件包含）"
+msgstr "Malicious payload injection (RCE/SQLi/XSS/LFI)"
+
+#: Site-Behavior-Auditor.php:2364
+msgid "数据探测: 作者枚举"
+msgstr "Data probing: Author Enumeration"
+
+#: Site-Behavior-Auditor.php:2369
+msgid "数据探测: 敏感信息/内容抓取"
+msgstr "Data probing: Sensitive info/Content scraping"
+
+#: Site-Behavior-Auditor.php:2373
+msgid "探测: filter注入"
+msgstr "Probing: filter injection"
+
+#: Site-Behavior-Auditor.php:2374
+msgid "探测: orderby注入"
+msgstr "Probing: orderby injection"
+
+#: Site-Behavior-Auditor.php:2375
+msgid "REST限制: 非法上下文"
+msgstr "REST limit: Illegal context"
+
+#: Site-Behavior-Auditor.php:2376
+msgid "REST限制: 分页超限"
+msgstr "REST limit: Pagination exceeded"
+
+#: Site-Behavior-Auditor.php:2377
+msgid "REST限制: 偏移超限"
+msgstr "REST limit: Offset exceeded"
+
+#: Site-Behavior-Auditor.php:2378
+msgid "SSRF探测: OEmbed代理"
+msgstr "SSRF probing: OEmbed proxy"
+
+#: Site-Behavior-Auditor.php:2382
+msgid "扫描: .well-known PHP"
+msgstr "Scanning: .well-known PHP"
+
+#: Site-Behavior-Auditor.php:2395
+msgid "扫描: %s"
+msgstr "Scanning: %s"
+
+#: Site-Behavior-Auditor.php:2421
+msgid "访问速率异常"
+msgstr "Abnormal access rate (CC)"
+
+#: Site-Behavior-Auditor.php:2572
+msgid "登录失败次数过多 (暴力破解防护)"
+msgstr "Too many login failures (Brute-force protection)"
+
+#: Site-Behavior-Auditor.php:2579
+msgid "您的 IP 处于临时封禁期，请 15 分钟后再试。"
+msgstr "Your IP is temporarily banned. Try again in 15 minutes."
+
+#: Site-Behavior-Auditor.php:2729 Site-Behavior-Auditor.php:2747
+msgid "未知"
+msgstr "Unknown"
+
+#: Site-Behavior-Auditor.php:2732
+msgid "内网 / Docker 本地"
+msgstr "Internal / Docker Local"
+
+#: Site-Behavior-Auditor.php:2791 Site-Behavior-Auditor.php:3520 Site-Behavior-Auditor.php:4814 Site-Behavior-Auditor.php:5224 Site-Behavior-Auditor.php:5455
+msgid "权限不足"
+msgstr "Permission Denied"
+
+#: Site-Behavior-Auditor.php:2794
+msgid "安全校验失败，请刷新页面后重试"
+msgstr "Security check failed. Please refresh the page and try again."
+
+#: Site-Behavior-Auditor.php:2876 Site-Behavior-Auditor.php:2983 Site-Behavior-Auditor.php:3560 Site-Behavior-Auditor.php:4961 Site-Behavior-Auditor.php:4995
 msgid "时间"
 msgstr "Time"
 
+#: Site-Behavior-Auditor.php:2877 Site-Behavior-Auditor.php:4962
 msgid "IP"
 msgstr "IP"
 
+#: Site-Behavior-Auditor.php:2878 Site-Behavior-Auditor.php:3091 Site-Behavior-Auditor.php:3435 Site-Behavior-Auditor.php:3448 Site-Behavior-Auditor.php:3487
 msgid "归属地"
 msgstr "Geo Location"
 
+#: Site-Behavior-Auditor.php:2879 Site-Behavior-Auditor.php:4964
 msgid "访问路径"
 msgstr "Path"
 
-msgid "总记录:"
-msgstr "Total:"
+#: Site-Behavior-Auditor.php:2880 Site-Behavior-Auditor.php:4965
+msgid "PV"
+msgstr "PV"
 
-msgid "◀ 上页"
-msgstr "◀ Prev"
+#: Site-Behavior-Auditor.php:2884
+msgid "该条件下暂无访客轨迹记录"
+msgstr "No visitor track records found for this filter."
 
-msgid "第"
-msgstr "Page"
+#: Site-Behavior-Auditor.php:2966 Site-Behavior-Auditor.php:3077 Site-Behavior-Auditor.php:3495
+msgid "内网/Docker"
+msgstr "Internal/Docker"
 
-msgid "页"
-msgstr " "
+#: Site-Behavior-Auditor.php:2968
+msgid "CF 审计放行"
+msgstr "CF Audit Pass"
 
-msgid "下页 ▶"
-msgstr "Next ▶"
+#: Site-Behavior-Auditor.php:2970 Site-Behavior-Auditor.php:3078
+msgid "内网保护"
+msgstr "Internal Protected"
 
-msgid "🚫 拦截日志 (%s)"
-msgstr "🚫 Blocked Logs (%s)"
+#: Site-Behavior-Auditor.php:2972
+msgid "已加白"
+msgstr "Whitelisted"
 
+#: Site-Behavior-Auditor.php:2974 Site-Behavior-Auditor.php:3082
+msgid "已封禁"
+msgstr "Banned"
+
+#: Site-Behavior-Auditor.php:2977
+msgid "封禁"
+msgstr "Ban"
+
+#: Site-Behavior-Auditor.php:2978
+msgid "加白"
+msgstr "Whitelist"
+
+#: Site-Behavior-Auditor.php:2984 Site-Behavior-Auditor.php:3561
 msgid "拦截 IP"
 msgstr "Blocked IP"
 
+#: Site-Behavior-Auditor.php:2984
+msgid "点击按此 IP 筛选"
+msgstr "Click to filter by this IP"
+
+#: Site-Behavior-Auditor.php:2985 Site-Behavior-Auditor.php:4997
 msgid "原因与目标"
 msgstr "Reason & Target"
 
-msgid "拦截"
-msgstr "Blocked"
+#: Site-Behavior-Auditor.php:2986 Site-Behavior-Auditor.php:3094 Site-Behavior-Auditor.php:3438 Site-Behavior-Auditor.php:3451 Site-Behavior-Auditor.php:3488
+msgid "操作"
+msgstr "Action"
 
-msgid "🔥 高频威胁排行榜"
-msgstr "🔥 High Frequency Threat Ranking"
+#: Site-Behavior-Auditor.php:2990
+msgid "该条件下暂无拦截记录"
+msgstr "No blocked logs found for this filter."
 
-msgid "🔄 同步历史数据"
-msgstr "🔄 Sync History"
+#: Site-Behavior-Auditor.php:3030
+msgid "当前筛选下暂无已封禁威胁 IP"
+msgstr "No banned threat IPs match this filter."
 
-msgid "实时统计"
-msgstr "Real-time Stats"
+#: Site-Behavior-Auditor.php:3047
+msgid "暂无匹配的威胁数据"
+msgstr "No matching threat data found."
 
+#: Site-Behavior-Auditor.php:3075
+msgid "官方 CDN 保护"
+msgstr "Official CDN Protected"
+
+#: Site-Behavior-Auditor.php:3080
+msgid "白名单"
+msgstr "Whitelisted"
+
+#: Site-Behavior-Auditor.php:3083
+msgid "解封"
+msgstr "Unban"
+
+#: Site-Behavior-Auditor.php:3085
+msgid "永久封禁"
+msgstr "Permanently Ban"
+
+#: Site-Behavior-Auditor.php:3089 Site-Behavior-Auditor.php:5251
 msgid "排名"
 msgstr "Rank"
 
+#: Site-Behavior-Auditor.php:3090 Site-Behavior-Auditor.php:3434 Site-Behavior-Auditor.php:3447 Site-Behavior-Auditor.php:5252
+msgid "IP 地址"
+msgstr "IP Address"
+
+#: Site-Behavior-Auditor.php:3092 Site-Behavior-Auditor.php:5254
+msgid "拦截次数"
+msgstr "Block Count"
+
+#: Site-Behavior-Auditor.php:3093 Site-Behavior-Auditor.php:5255
 msgid "最后活动"
 msgstr "Last Active"
 
-msgid "加载中..."
-msgstr "Loading..."
-
-msgid "🚫 永久封禁名单"
-msgstr "🚫 Permanent Ban List"
-
-msgid "🛠️ SBA 防御设置"
-msgstr "🛠️ SBA Security Config"
-
-msgid "📖 核心功能配置指南"
-msgstr "📖 Core Feature Guide"
-
-msgid "1. <b>性能对账：</b>数据每 10 分钟写库。若觉延迟，按 <code>Ctrl + F5</code> 强制对账。白名单用户豁免所有拦截。"
-msgstr "1. <b>Performance:</b> Data writes every 10m. Press <code>Ctrl+F5</code> to force sync. Whitelisted users are exempt."
-
-msgid "2. <b>入口保护：</b>系统已自动封锁 wp-login.php 和 wp-admin 目录。请使用 <code>[sba_login_box]</code> 短代码在前台展示登录面板。"
-msgstr "2. <b>Entry Protection:</b> wp-login and wp-admin are blocked. Use <code>[sba_login_box]</code> shortcode for front-end login."
-
-msgid "3. <b>IP 信任：</b>看仪表盘 IP。若为 127.0.0.1 或内网 IP，请根据 CDN/代理环境切换至「Nginx」或「Cloudflare」。"
-msgstr "3. <b>IP Trust:</b> Check Dashboard IP. If 127.0.0.1, change source to Nginx or Cloudflare."
-
-msgid "4. <b>AJAX 补丁：</b>无痕访问首页。若「访客轨迹」未增加记录，说明 PHP 被静态缓存截断，此时必须开启。"
-msgstr "4. <b>AJAX Patch:</b> Enable this if visitor tracks aren't updating due to static caching."
-
-msgid "5. <b>爬虫防御：</b>「Cookie 校验」识别无状态脚本。内置「蜜罐陷阱」会自动诱捕并封禁扫描页面的恶意爬虫。"
-msgstr "5. <b>Anti-Bot:</b> Cookie check identifies scripts. Honeypot traps and bans scanners automatically."
-
-msgid "✅ 信任通道"
-msgstr "✅ Trust Channel"
-
-msgid "用户名白名单"
-msgstr "Username Whitelist"
-
-msgid "登录此用户时，系统自动信任，不执行拦截逻辑。"
-msgstr "Logged-in users in this list are exempt from blocks."
-
-msgid "应急密钥"
-msgstr "Emergency Key"
-
-msgid "访问 <code>域名/?sba_key=密钥</code> 可自动加白名单。"
-msgstr "Visit <code>domain.com/?sba_key=key</code> to whitelist your IP automatically."
-
-msgid "IP 白名单"
-msgstr "IP Whitelist"
-
-msgid "每行一个 IP。支持 IPv4 和 IPv6。"
-msgstr "One IP per line. Supports IPv4/v6."
-
-msgid "🚫 防御配置"
-msgstr "🚫 Defense Config"
-
-msgid "CC 封禁阈值"
-msgstr "CC Ban Threshold"
-
-msgid "次/分"
-msgstr "Req/Min"
-
-msgid "单 IP 每分钟请求超过此值自动封禁（0 为关闭）。"
-msgstr "Ban IP if requests exceed this per minute (0 to disable)."
-
-msgid "IP 信任来源"
-msgstr "IP Trust Source"
-
-msgid "REMOTE_ADDR (标准直连)"
-msgstr "REMOTE_ADDR (Direct)"
-
-msgid "Cloudflare (CF_IP)"
-msgstr "Cloudflare (CF_IP)"
-
-msgid "Nginx 转发 (REAL_IP)"
-msgstr "Nginx (REAL_IP)"
-
-msgid "标准代理 (XFF)"
-msgstr "Proxy (XFF)"
-
-msgid "根据 CDN 环境选择正确的 IP 来源。"
-msgstr "Select the correct source based on your CDN environment."
-
-msgid "AJAX 异步统计"
-msgstr "AJAX Async Stats"
-
-msgid "启用异步统计（解决静态 HTML 缓存导致的 PV 丢失）"
-msgstr "Enable async stats to solve PV loss from static caching."
-
-msgid "追加拦截路径"
-msgstr "Evil Paths"
-
-msgid "爬虫特征正则"
-msgstr "Crawler Regex"
-
-msgid "高级策略"
-msgstr "Advanced Policy"
-
-msgid "启用 Cookie 身份校验"
-msgstr "Enable Cookie Validation"
-
-msgid "拦截重定向"
-msgstr "Block Redirect URL"
-
-msgid "🔒 出站安全（SSRF 防御）"
-msgstr "🔒 Outbound Security (SSRF)"
-
-msgid "DNS Rebinding"
-msgstr "DNS Rebinding"
-
-msgid "启用强制 IP 直连 + Host 头校验"
-msgstr "Enable Forced IP Connection + Host Header Check"
-
-msgid "出站 IP 白名单"
-msgstr "Outbound Whitelist"
-
-msgid "192.168.1.100\n10.0.0.0/8"
-msgstr "192.168.1.100\n10.0.0.0/8"
-
-msgid "额外黑名单 (CIDR)"
-msgstr "Extra Blacklist (CIDR)"
-
-msgid "192.0.2.0/24, 203.0.113.0/24"
-msgstr "192.0.2.0/24, 203.0.113.0/24"
-
-msgid "📁 IP 归属地库 (ip2region xdb) 分片上传"
-msgstr "📁 IP Database (ip2region xdb) Chunk Upload"
-
-msgid "IPv4 库"
-msgstr "IPv4 Library"
-
-msgid "IPv6 库"
-msgstr "IPv6 Library"
-
-msgid "已上传"
-msgstr "Uploaded"
-
-msgid "未上传"
-msgstr "Not Uploaded"
-
-msgid "上传"
-msgstr "Upload"
-
-msgid "取消上传"
-msgstr "Cancel"
-
-msgid "⚙️ 服务器环境检测"
-msgstr "⚙️ Server Environment"
-
-msgid "PHP 版本"
-msgstr "PHP Version"
-
-msgid "若需上传大文件（超过 10MB），建议将 <code>upload_max_filesize</code> 和 <code>post_max_size</code> 调至至少 64M。"
-msgstr "If uploading >10MB, adjust upload_max_filesize and post_max_size to 64M."
-
-msgid "网络良好，分片大小提升至"
-msgstr "Network good, chunk size increased to"
-
-msgid "上传失败"
-msgstr "Upload Failed"
-
-msgid "单片过大，已降低至"
-msgstr "Chunk too large, reduced to"
-
-msgid "重试中..."
-msgstr "Retrying..."
-
-msgid "网络错误"
-msgstr "Network Error"
-
-msgid "上传超时"
-msgstr "Upload Timeout"
-
-msgid "区间"
-msgstr "Range"
-
-msgid "上传失败，"
-msgstr "Upload failed, "
-
-msgid "秒后重试"
-msgstr "s before retry"
-
-msgid "查询状态失败"
-msgstr "Failed to query status"
-
-msgid "中断请求失败"
-msgstr "Failed to interrupt"
-
-msgid "准备上传，动态分片大小"
-msgstr "Preparing upload, dynamic chunk size"
-
-msgid "剩余"
-msgstr "Remaining"
-
-msgid "个区间"
-msgstr "intervals"
-
-msgid "上传并合并完成"
-msgstr "Upload and merge complete"
-
-msgid "上传成功，正在刷新页面..."
-msgstr "Upload successful, refreshing..."
-
-msgid "上传成功"
-msgstr "Upload Successful"
-
-msgid "上传失败:"
-msgstr "Upload Failed:"
-
-msgid "上传未完全完成"
-msgstr "Upload incomplete"
-
-msgid "上传失败："
-msgstr "Upload Failed: "
-
-msgid "请选择文件"
-msgstr "Please select a file"
-
-msgid "只允许 .xdb 格式的文件"
-msgstr "Only .xdb files allowed."
-
-msgid "确定要中断上传并清理已上传的临时文件吗？"
-msgstr "Are you sure you want to cancel and cleanup temp files?"
-
-msgid "正在中断并清理临时文件..."
-msgstr "Interrupting and cleaning temp files..."
-
-msgid "已中断上传，临时文件已清理"
-msgstr "Upload cancelled and temp files cleaned."
-
-msgid "中断失败："
-msgstr "Interrupt failed: "
-
-msgid "分片接收成功"
-msgstr "Chunk received."
-
-msgid "设置已保存。"
-msgstr "Settings saved."
-
-msgid "SMTP 测试邮件 - %s"
-msgstr "SMTP Test Mail - %s"
-
-msgid "这是一封测试邮件，确认您的 SMTP 配置正确。"
-msgstr "This is a test mail to confirm SMTP settings."
-
-msgid "测试邮件已发送到 %s，请检查收件箱。"
-msgstr "Test mail sent to %s. Please check."
-
-msgid "测试邮件发送失败：%s"
-msgstr "Test mail failed: %s"
-
-msgid "请输入有效的测试邮箱地址。"
-msgstr "Please enter a valid test email."
-
-msgid "SMTP 邮件设置"
-msgstr "SMTP Mail Config"
-
-msgid "SMTP 主机"
-msgstr "SMTP Host"
-
-msgid "例如：smtp.gmail.com"
-msgstr "e.g., smtp.gmail.com"
-
-msgid "端口"
-msgstr "Port"
-
-msgid "常用：587 (TLS) 或 465 (SSL)"
-msgstr "Commonly 587 (TLS) or 465 (SSL)"
-
-msgid "加密方式"
-msgstr "Encryption"
-
-msgid "无"
-msgstr "None"
-
-msgid "TLS"
-msgstr "TLS"
-
-msgid "SSL"
-msgstr "SSL"
-
-msgid "启用认证"
-msgstr "Enable Auth"
-
-msgid "通常需要勾选"
-msgstr "Usually required"
-
-msgid "发件人邮箱"
-msgstr "From Email"
-
-msgid "留空则使用 WordPress 默认"
-msgstr "Leave empty for WP default"
-
-msgid "发件人名称"
-msgstr "From Name"
-
-msgid "例如：网站名称"
-msgstr "e.g., Site Name"
-
-msgid "测试邮件发送"
-msgstr "Send Test Email"
-
-msgid "接收测试邮箱"
-msgstr "Receiver Email"
-
-msgid "当前在线"
-msgstr "Online Now"
-
-msgid "今日访客"
-msgstr "Today Visitors"
-
-msgid "累积浏览"
-msgstr "Accumulated PV"
-
-msgid "🛡️ SBA 系统安全限制：仅允许 HTTP/HTTPS 协议。"
-msgstr "🛡️ SBA Security: Only HTTP/HTTPS allowed."
-
-msgid "禁止访问内网/敏感 IP: %s"
-msgstr "Access to Intranet/Sensitive IP forbidden: %s"
-
-msgid "🛡️ SBA 系统安全限制：禁止访问内部网络资源。"
-msgstr "🛡️ SBA Security: Internal network access prohibited."
-
-msgid "SSRF: %s"
-msgstr "SSRF: %s"
-
-msgid "✅ 您的 IP 已成功加入 white 列表，拦截已解除。"
-msgstr "✅ Your IP has been whitelisted. Blocking lifted."
-
-msgid "🚀 SBA 站点行为监控 v%s"
-msgstr "🚀 SBA Site Behavior Monitor v%s"
-
-msgid "发送测试邮件"
-msgstr "Send Test Email"
-
-msgid "确定要永久封禁该 IP 吗？"
-msgstr "Are you sure you want to permanently ban this IP?"
-
-msgid "确定要解除该 IP 的封禁吗？"
-msgstr "Are you sure you want to unban this IP?"
-
-msgid "保存设置"
-msgstr "Save Settings"
-
-msgid "📥 导出 CSV"
-msgstr "📥 Export CSV"
-
+#: Site-Behavior-Auditor.php:3124
+msgid "对账失败，数据库错误："
+msgstr "Sync failed, database error: "
+
+#: Site-Behavior-Auditor.php:3171
+msgid "历史数据对账完成！共同步 %d 条威胁 IP 记录。"
+msgstr "Historical sync complete! Synced %d threat IP records."
+
+#: Site-Behavior-Auditor.php:3173
+msgid "已自动过滤 %d 条 Cloudflare 节点。"
+msgstr "Filtered %d Cloudflare official nodes."
+
+#: Site-Behavior-Auditor.php:3176
+msgid "已自动过滤 %d 条内网/Docker IP。"
+msgstr "Filtered %d internal/Docker IPs."
+
+#: Site-Behavior-Auditor.php:3206 Site-Behavior-Auditor.php:3282
+msgid "无效的 IP 或 CIDR 地址格式"
+msgstr "Invalid IP or CIDR format."
+
+#: Site-Behavior-Auditor.php:3211
+msgid "不能封禁您当前正在使用的管理员 IP，以免误锁自己"
+msgstr "You cannot ban your current administrator IP to prevent locking yourself out."
+
+#: Site-Behavior-Auditor.php:3215
+msgid "该 IP 属于 Cloudflare 官方 CDN 节点，禁止永久封禁以免影响全站访问"
+msgstr "This IP belongs to Cloudflare official CDN nodes and cannot be permanently banned."
+
+#: Site-Behavior-Auditor.php:3225
+msgid "该 IP/网段属于本机或 Docker 内网地址，受内网保护机制限制禁止封禁"
+msgstr "This IP/CIDR belongs to local/Docker internal ranges and is protected from banning."
+
+#: Site-Behavior-Auditor.php:3230
+msgid "此 IP 在白名单中，无法封禁"
+msgstr "This IP is whitelisted and cannot be banned."
+
+#: Site-Behavior-Auditor.php:3238
+msgid "管理员手动永久封禁"
+msgstr "Manually Permanently Banned by Admin"
+
+#: Site-Behavior-Auditor.php:3242
+msgid "IP/网段 %s 已被永久封禁"
+msgstr "IP/CIDR %s has been permanently banned."
+
+#: Site-Behavior-Auditor.php:3269
+msgid "IP %s 已解除封禁"
+msgstr "IP %s has been unbanned."
+
+#: Site-Behavior-Auditor.php:3273
+msgid "未在封禁列表中找到该 IP"
+msgstr "IP not found in ban list."
+
+#: Site-Behavior-Auditor.php:3308
+msgid "已将 %s 加入白名单并解除所有拦截"
+msgstr "Added %s to whitelist and lifted all blocks."
+
+#: Site-Behavior-Auditor.php:3316
+msgid "请输入有效的 IP 地址"
+msgstr "Please enter a valid IP address."
+
+#: Site-Behavior-Auditor.php:3334
+msgid "已清除 IP %s 的全部封禁与登录锁定状态"
+msgstr "Cleared all bans and login locks for IP %s."
+
+#: Site-Behavior-Auditor.php:3346
+msgid "清理完成（保留近 %d 天）：共清理 %d 条过期记录与临时缓存。"
+msgstr "Cleanup complete (retaining last %d days): purged %d expired records & transients."
+
+#: Site-Behavior-Auditor.php:3361
+msgid "已强制将内存写缓冲（PV/轨迹/拦截/威胁汇总）全部刷入数据库并刷新缓存。"
+msgstr "Flushed all RAM write buffers (PV/tracks/blocks/threats) to DB and refreshed caches."
+
+#: Site-Behavior-Auditor.php:3386
+msgid "配置文件格式无效，请确认是从 SBA 导出的 JSON 文件。"
+msgstr "Invalid config file format. Please select a JSON file exported from SBA."
+
+#: Site-Behavior-Auditor.php:3414
+msgid "配置导入成功！即将刷新页面..."
+msgstr "Config imported successfully! Reloading page..."
+
+#: Site-Behavior-Auditor.php:3429
+msgid "当前没有处于登录锁定或高频失败状态的 IP。"
+msgstr "No IPs are currently locked out or have high login failure counts."
+
+#: Site-Behavior-Auditor.php:3436 Site-Behavior-Auditor.php:3449
+msgid "失败次数"
+msgstr "Failures"
+
+#: Site-Behavior-Auditor.php:3437
+msgid "状态 / 封禁至"
+msgstr "Status / Locked Until"
+
+#: Site-Behavior-Auditor.php:3444
+msgid "已锁定至 "
+msgstr "Locked until "
+
+#: Site-Behavior-Auditor.php:3445
+msgid "已触发验证码"
+msgstr "Captcha Triggered"
+
+#: Site-Behavior-Auditor.php:3450
+msgid "状态"
+msgstr "Status"
+
+#: Site-Behavior-Auditor.php:3451
+msgid "一键解锁"
+msgstr "Unlock"
+
+#: Site-Behavior-Auditor.php:3463
+msgid "未能识别有效 IP 地址"
+msgstr "Unable to detect a valid IP address."
+
+#: Site-Behavior-Auditor.php:3475
+msgid "已将当前 IP (%s) 加入白名单"
+msgstr "Added current IP (%s) to whitelist."
+
+#: Site-Behavior-Auditor.php:3482
+msgid "暂无手动封禁的 IP。"
+msgstr "No manually banned IPs."
+
+#: Site-Behavior-Auditor.php:3486
+msgid "IP / CIDR 地址"
+msgstr "IP / CIDR Address"
+
+#: Site-Behavior-Auditor.php:3492
+msgid "CIDR 网段"
+msgstr "CIDR Range"
+
+#: Site-Behavior-Auditor.php:3500
+msgid "IP / CIDR"
+msgstr "IP / CIDR"
+
+#: Site-Behavior-Auditor.php:3502
+msgid "解除封禁"
+msgstr "Unban"
+
+#: Site-Behavior-Auditor.php:3546
+msgid "日期 %s 暂无拦截数据可供导出"
+msgstr "No blocked logs available for export on %s."
+
+#: Site-Behavior-Auditor.php:3547
+msgid "导出提示"
+msgstr "Export Notice"
+
+#: Site-Behavior-Auditor.php:3562
 msgid "拦截原因"
 msgstr "Reason"
 
+#: Site-Behavior-Auditor.php:3563
 msgid "目标路径"
 msgstr "Target URL"
 
-msgid "今日暂无拦截数据可供导出"
-msgstr "No data blocked today for export."
+#: Site-Behavior-Auditor.php:3668
+msgid "登录面板连续失败触发 24h 封禁"
+msgstr "Login box consecutive failures triggered 24h ban"
+
+#: Site-Behavior-Auditor.php:3683
+msgid "安全提醒"
+msgstr "Security Alert"
+
+#: Site-Behavior-Auditor.php:3683
+msgid "IP被封禁"
+msgstr "IP Banned"
+
+#: Site-Behavior-Auditor.php:3684
+msgid ""
+"IP: %s\n"
+"失败次数: %d\n"
+"封禁至: %s"
+msgstr ""
+"IP: %s\n"
+"Failed Attempts: %d\n"
+"Banned Until: %s"
+
+#: Site-Behavior-Auditor.php:3791
+msgid "密码重置链接已发送到您的邮箱，请查收。"
+msgstr "Reset link sent to your email. Please check."
+
+#: Site-Behavior-Auditor.php:3795
+msgid "密码修改成功，请使用新密码登录。"
+msgstr "Password changed. Use your new password to login."
+
+#: Site-Behavior-Auditor.php:3799
+msgid "账号激活成功！"
+msgstr "Account activated successfully!"
+
+#: Site-Behavior-Auditor.php:3817
+msgid "欢迎回来"
+msgstr "Welcome Back"
+
+#: Site-Behavior-Auditor.php:3820
+msgid "控制台"
+msgstr "Dashboard"
+
+#: Site-Behavior-Auditor.php:3821
+msgid "个人资料"
+msgstr "Profile"
+
+#: Site-Behavior-Auditor.php:3822
+msgid "注销"
+msgstr "Logout"
+
+#: Site-Behavior-Auditor.php:3844 Site-Behavior-Auditor.php:3862 Site-Behavior-Auditor.php:3937
+msgid "登录"
+msgstr "Login"
+
+#: Site-Behavior-Auditor.php:3846 Site-Behavior-Auditor.php:3879 Site-Behavior-Auditor.php:3938
+msgid "注册"
+msgstr "Register"
+
+#: Site-Behavior-Auditor.php:3848
+msgid "忘记密码"
+msgstr "Forgot Password"
+
+#: Site-Behavior-Auditor.php:3851 Site-Behavior-Auditor.php:3883
+msgid "用户名或邮箱"
+msgstr "Username or Email"
+
+#: Site-Behavior-Auditor.php:3852
+msgid "密码"
+msgstr "Password"
+
+#: Site-Behavior-Auditor.php:3852 Site-Behavior-Auditor.php:3868 Site-Behavior-Auditor.php:3870
+msgid "显示或隐藏密码"
+msgstr "Show or hide password"
+
+#: Site-Behavior-Auditor.php:3853
+msgid "记住我"
+msgstr "Remember Me"
+
+#: Site-Behavior-Auditor.php:3857 Site-Behavior-Auditor.php:3874 Site-Behavior-Auditor.php:3887
+msgid "换一题"
+msgstr "Refresh captcha"
+
+#: Site-Behavior-Auditor.php:3859 Site-Behavior-Auditor.php:3876 Site-Behavior-Auditor.php:3889
+msgid "请输入计算结果"
+msgstr "Enter calculation result"
+
+#: Site-Behavior-Auditor.php:3866 Site-Behavior-Auditor.php:6467
+msgid "用户名"
+msgstr "Username"
+
+#: Site-Behavior-Auditor.php:3867
+msgid "邮箱"
+msgstr "Email"
+
+#: Site-Behavior-Auditor.php:3868
+msgid "密码（至少8位，含字母与数字）"
+msgstr "Password (min 8 chars, letters & numbers)"
+
+#: Site-Behavior-Auditor.php:3870
+msgid "确认密码"
+msgstr "Confirm Password"
+
+#: Site-Behavior-Auditor.php:3892 Site-Behavior-Auditor.php:3939
+msgid "发送重置链接"
+msgstr "Send Reset Link"
+
+#: Site-Behavior-Auditor.php:3940
+msgid "登录中..."
+msgstr "Logging in..."
+
+#: Site-Behavior-Auditor.php:3941
+msgid "注册中..."
+msgstr "Registering..."
+
+#: Site-Behavior-Auditor.php:3942
+msgid "发送中..."
+msgstr "Sending..."
+
+#: Site-Behavior-Auditor.php:3943
+msgid "两次输入的密码不一致。"
+msgstr "Passwords do not match."
+
+#: Site-Behavior-Auditor.php:3944 Site-Behavior-Auditor.php:4384
+msgid "密码必须至少8位，且包含字母和数字。"
+msgstr "Must be 8+ chars with letters & numbers."
+
+#: Site-Behavior-Auditor.php:3945
+msgid "请先填写验证码。"
+msgstr "Please enter captcha first."
+
+#: Site-Behavior-Auditor.php:3946
+msgid "网络错误，请稍后重试。"
+msgstr "Network error. Try again later."
+
+#: Site-Behavior-Auditor.php:3947
+msgid "验证码："
+msgstr "Captcha: "
+
+#: Site-Behavior-Auditor.php:3948 Site-Behavior-Auditor.php:4285 Site-Behavior-Auditor.php:4296 Site-Behavior-Auditor.php:4323 Site-Behavior-Auditor.php:4358
+msgid "由于多次失败，您的IP已被封禁24小时。"
+msgstr "IP banned for 24 hours due to multiple failures."
+
+#: Site-Behavior-Auditor.php:3949
+msgid "请填写完整信息。"
+msgstr "Please fill in all required fields."
+
+#: Site-Behavior-Auditor.php:3950
+msgid "弱"
+msgstr "Weak"
+
+#: Site-Behavior-Auditor.php:3951
+msgid "中"
+msgstr "Medium"
+
+#: Site-Behavior-Auditor.php:3952
+msgid "强"
+msgstr "Strong"
+
+#: Site-Behavior-Auditor.php:4237
+msgid "您已登录，正在刷新页面..."
+msgstr "You are already logged in. Refreshing..."
+
+#: Site-Behavior-Auditor.php:4255 Site-Behavior-Auditor.php:4277 Site-Behavior-Auditor.php:4346 Site-Behavior-Auditor.php:4431
+msgid "页面已过期，请刷新页面后重试。"
+msgstr "Page expired. Please refresh and try again."
+
+#: Site-Behavior-Auditor.php:4262
+msgid "您已被封禁24小时，请稍后再试。"
+msgstr "Your IP is banned for 24 hours. Please try again later."
+
+#: Site-Behavior-Auditor.php:4265
+msgid "当前无需验证码"
+msgstr "Captcha is not required right now."
+
+#: Site-Behavior-Auditor.php:4281 Site-Behavior-Auditor.php:4354 Site-Behavior-Auditor.php:4435
+msgid "操作过于频繁，请稍后再试。"
+msgstr "Too frequent operations. Try again later."
+
+#: Site-Behavior-Auditor.php:4298 Site-Behavior-Auditor.php:4366 Site-Behavior-Auditor.php:4447
+msgid "验证码错误，请重新输入。"
+msgstr "Incorrect captcha. Please try again."
+
+#: Site-Behavior-Auditor.php:4306
+msgid "请输入用户名和密码。"
+msgstr "Please enter your username and password."
+
+#: Site-Behavior-Auditor.php:4327
+msgid "用户名或密码不正确，请重试。"
+msgstr "Incorrect username or password. Please try again."
+
+#: Site-Behavior-Auditor.php:4335
+msgid "账号尚未激活，请先查收激活邮件完成激活。"
+msgstr "Account not activated yet. Please check your activation email."
+
+#: Site-Behavior-Auditor.php:4340
+msgid "登录成功，正在跳转..."
+msgstr "Login successful, redirecting..."
+
+#: Site-Behavior-Auditor.php:4349
+msgid "站点当前未开放新用户注册。"
+msgstr "New user registration is currently disabled."
+
+#: Site-Behavior-Auditor.php:4375
+msgid "所有字段都不能为空。"
+msgstr "All fields are required."
+
+#: Site-Behavior-Auditor.php:4378
+msgid "用户名包含不支持的非法字符，请修改后重试。"
+msgstr "Username contains unsupported characters. Please modify and retry."
+
+#: Site-Behavior-Auditor.php:4381
+msgid "请输入有效的邮箱地址。"
+msgstr "Please enter a valid email address."
+
+#: Site-Behavior-Auditor.php:4387
+msgid "用户名已存在，请更换。"
+msgstr "Username already exists. Please choose another."
+
+#: Site-Behavior-Auditor.php:4390
+msgid "邮箱已被注册，请更换或尝试找回密码。"
+msgstr "Email is already registered. Use another or reset your password."
+
+#: Site-Behavior-Auditor.php:4408
+msgid "请激活您的账号 - %s"
+msgstr "Activate your account - %s"
+
+#: Site-Behavior-Auditor.php:4410
+msgid ""
+"您好 %s,\n"
+"\n"
+"请点击以下链接激活您的账号（链接24小时内有效）：\n"
+"%s\n"
+"\n"
+"如果没有注册过，请忽略此邮件。"
+msgstr ""
+"Hello %s,\n"
+"\n"
+"Please click the link below to activate (valid for 24h):\n"
+"%s\n"
+"\n"
+"If you did not register, ignore this."
+
+#: Site-Behavior-Auditor.php:4421
+msgid "激活邮件发送失败，请联系管理员检查 SMTP 配置。"
+msgstr "Failed to send activation email. Please contact admin to check SMTP settings."
+
+#: Site-Behavior-Auditor.php:4425
+msgid "注册成功，请查收激活邮件完成激活。"
+msgstr "Registration successful. Please check your email to activate your account."
+
+#: Site-Behavior-Auditor.php:4452
+msgid "请输入用户名或邮箱。"
+msgstr "Please enter your username or email."
+
+#: Site-Behavior-Auditor.php:4457
+msgid "如果该用户名或邮箱已注册，重置链接已发送至对应邮箱，请查收。"
+msgstr "If the username or email is registered, a password reset link has been sent."
+
+#: Site-Behavior-Auditor.php:4465
+msgid "无法生成重置链接，请稍后重试。"
+msgstr "Cannot generate reset link. Try later."
+
+#: Site-Behavior-Auditor.php:4469
+msgid "重置密码 - %s"
+msgstr "Reset Password - %s"
+
+#: Site-Behavior-Auditor.php:4470
+msgid ""
+"请点击以下链接重置密码（链接24小时内有效）：\n"
+"%s"
+msgstr ""
+"Click link below to reset (valid for 24h):\n"
+"%s"
+
+#: Site-Behavior-Auditor.php:4476
+msgid "邮件发送失败，请联系管理员检查 SMTP 配置。"
+msgstr "Failed to send email. Please contact admin to check SMTP settings."
+
+#: Site-Behavior-Auditor.php:4487
+msgid "激活链接无效。"
+msgstr "Invalid activation link."
+
+#: Site-Behavior-Auditor.php:4487 Site-Behavior-Auditor.php:4492 Site-Behavior-Auditor.php:4512
+msgid "激活失败"
+msgstr "Activation Failed"
+
+#: Site-Behavior-Auditor.php:4492
+msgid "激活链接无效或已使用。"
+msgstr "Activation link invalid or already used."
+
+#: Site-Behavior-Auditor.php:4499
+msgid "激活链接已超过 24 小时有效期，请重新注册或联系管理员。"
+msgstr "Activation link has expired (valid for 24 hours). Please register again or contact admin."
+
+#: Site-Behavior-Auditor.php:4499
+msgid "激活已过期"
+msgstr "Activation Expired"
+
+#: Site-Behavior-Auditor.php:4512
+msgid "激活码不正确。"
+msgstr "Incorrect activation key."
+
+#: Site-Behavior-Auditor.php:4518
+msgid "全行为审计"
+msgstr "Behavior Audit"
+
+#: Site-Behavior-Auditor.php:4520 Site-Behavior-Auditor.php:4806
+msgid "威胁排行榜"
+msgstr "Threat Ranking"
+
+#: Site-Behavior-Auditor.php:4521
+msgid "SMTP 邮件"
+msgstr "SMTP Mail"
+
+#: Site-Behavior-Auditor.php:4574
+msgid "「自定义前台登录页」必须是有效的网址且不能指向 wp-login.php。"
+msgstr "\"Custom Frontend Login URL\" must be a valid URL and cannot point to wp-login.php."
+
+#: Site-Behavior-Auditor.php:4584
+msgid "「爬虫特征正则」格式有误，已保留上次的有效配置。"
+msgstr "Invalid \"Crawler Regex\" syntax; kept previous valid pattern."
+
+#: Site-Behavior-Auditor.php:4597
+msgid "「拦截重定向」必须是有效的 http:// 或 https:// 地址。"
+msgstr "\"Block Redirect URL\" must be a valid http:// or https:// URL."
+
+#: Site-Behavior-Auditor.php:4600
+msgid "「拦截重定向」不能指向本站域名，否则会引发重定向死循环，已自动清空。"
+msgstr "\"Block Redirect URL\" cannot point to this site's own domain (redirect loop risk); cleared automatically."
+
+#: Site-Behavior-Auditor.php:4776
+msgid "🛡️ SBA 站点安全与流量概览"
+msgstr "🛡️ SBA Site Security & Traffic Overview"
+
+#: Site-Behavior-Auditor.php:4788
+msgid "5分钟在线"
+msgstr "Online (5m)"
+
+#: Site-Behavior-Auditor.php:4792
+msgid "今日 UV / PV"
+msgstr "Today UV / PV"
+
+#: Site-Behavior-Auditor.php:4796
+msgid "今日拦截"
+msgstr "Blocked Today"
+
+#: Site-Behavior-Auditor.php:4800
+msgid "永久封禁 IP"
+msgstr "Permanently Banned IPs"
+
+#: Site-Behavior-Auditor.php:4805
+msgid "进入审计面板"
+msgstr "Open Audit Dashboard"
+
+#: Site-Behavior-Auditor.php:4867
+msgid "🚀 SBA 站点行为监控 v%s"
+msgstr "🚀 SBA Site Behavior Monitor v%s"
+
+#: Site-Behavior-Auditor.php:4870
+msgid "当前在线 (5分钟内)"
+msgstr "Online Now (5 min)"
+
+#: Site-Behavior-Auditor.php:4874
+msgid "今日 (%s) UV"
+msgstr "Today (%s) UV"
+
+#: Site-Behavior-Auditor.php:4878
+msgid "今日 (%s) PV"
+msgstr "Today (%s) PV"
+
+#: Site-Behavior-Auditor.php:4882
+msgid "今日 (%s) 拦截"
+msgstr "Today (%s) Blocked"
+
+#: Site-Behavior-Auditor.php:4889
+msgid "📈 30天访问趋势"
+msgstr "📈 30-Day Traffic Trend"
+
+#: Site-Behavior-Auditor.php:4893
+msgid "📊 30天审计详表"
+msgstr "📊 30-Day Audit Table"
+
+#: Site-Behavior-Auditor.php:4898
+msgid "日期"
+msgstr "Date"
+
+#: Site-Behavior-Auditor.php:4899
+msgid "UV (人)"
+msgstr "UV (People)"
+
+#: Site-Behavior-Auditor.php:4900
+msgid "PV (次)"
+msgstr "PV (Hits)"
+
+#: Site-Behavior-Auditor.php:4901
+msgid "拦截 (次)"
+msgstr "Blocked (Times)"
+
+#: Site-Behavior-Auditor.php:4902
+msgid "深度"
+msgstr "Depth"
+
+#: Site-Behavior-Auditor.php:4929
+msgid "🛡️ 近 7 天攻击类型分布 (Top 6)"
+msgstr "🛡️ Top 6 Attack Reasons (Last 7 Days)"
+
+#: Site-Behavior-Auditor.php:4930
+msgid "快速识别站点主要面临的威胁类型"
+msgstr "Quickly identify the primary threat types targeting your site"
+
+#: Site-Behavior-Auditor.php:4939
+msgid "次"
+msgstr "hits"
+
+#: Site-Behavior-Auditor.php:4950
+msgid "👣 访客轨迹"
+msgstr "👣 Visitor Tracks"
+
+#: Site-Behavior-Auditor.php:4952
+msgid "搜索 IP 或路径..."
+msgstr "Search IP or path..."
+
+#: Site-Behavior-Auditor.php:4954 Site-Behavior-Auditor.php:4987
+msgid "🔄 刷新"
+msgstr "🔄 Refresh"
+
+#: Site-Behavior-Auditor.php:4968 Site-Behavior-Auditor.php:5001 Site-Behavior-Auditor.php:5259 Site-Behavior-Auditor.php:5301
+msgid "加载中..."
+msgstr "Loading..."
+
+#: Site-Behavior-Auditor.php:4972 Site-Behavior-Auditor.php:5005
+msgid "总记录:"
+msgstr "Total:"
+
+#: Site-Behavior-Auditor.php:4974 Site-Behavior-Auditor.php:5007
+msgid "◀ 上页"
+msgstr "◀ Prev"
+
+#: Site-Behavior-Auditor.php:4975 Site-Behavior-Auditor.php:5008 Site-Behavior-Auditor.php:5265
+msgid "第"
+msgstr "Page"
+
+#: Site-Behavior-Auditor.php:4975 Site-Behavior-Auditor.php:5008 Site-Behavior-Auditor.php:5265
+msgid "页"
+msgstr " "
+
+#: Site-Behavior-Auditor.php:4976 Site-Behavior-Auditor.php:5009
+msgid "下页 ▶"
+msgstr "Next ▶"
+
+#: Site-Behavior-Auditor.php:4983
+msgid "🚫 拦截日志"
+msgstr "🚫 Blocked Logs"
+
+#: Site-Behavior-Auditor.php:4985
+msgid "搜索 IP / 原因 / 路径..."
+msgstr "Search IP / reason / path..."
+
+#: Site-Behavior-Auditor.php:4988
+msgid "📥 导出 CSV"
+msgstr "📥 Export CSV"
+
+#: Site-Behavior-Auditor.php:4996
+msgid "拦截 IP / 归属地"
+msgstr "Blocked IP / Geo"
+
+#: Site-Behavior-Auditor.php:5021
+msgid "拦截"
+msgstr "Blocked"
+
+#: Site-Behavior-Auditor.php:5022
+msgid "加载失败，请刷新页面重试"
+msgstr "Failed to load. Please refresh and try again."
+
+#: Site-Behavior-Auditor.php:5023
+msgid "请先选择日期"
+msgstr "Please select a date first."
+
+#: Site-Behavior-Auditor.php:5024
+msgid "确定要永久封禁该 IP 吗？"
+msgstr "Are you sure you want to permanently ban this IP?"
+
+#: Site-Behavior-Auditor.php:5025
+msgid "确定要将该 IP 加入白名单并解除所有拦截吗？"
+msgstr "Add this IP to whitelist and lift all blocks?"
+
+#: Site-Behavior-Auditor.php:5026 Site-Behavior-Auditor.php:5310
+msgid "封禁请求失败"
+msgstr "Ban request failed."
+
+#: Site-Behavior-Auditor.php:5027
+msgid "加白请求失败"
+msgstr "Whitelist request failed."
+
+#: Site-Behavior-Auditor.php:5229
+msgid "🔥 高频威胁排行榜"
+msgstr "🔥 High Frequency Threat Ranking"
+
+#: Site-Behavior-Auditor.php:5230 Site-Behavior-Auditor.php:5314
+msgid "🔄 同步历史数据并过滤 CF/内网节点"
+msgstr "🔄 Sync History & Filter CF/Internal IPs"
+
+#: Site-Behavior-Auditor.php:5236
+msgid "实时统计"
+msgstr "Real-time Stats"
+
+#: Site-Behavior-Auditor.php:5237
+msgid "总威胁 IP:"
+msgstr "Total Threat IPs:"
+
+#: Site-Behavior-Auditor.php:5240
+msgid "按 IP 搜索..."
+msgstr "Search by IP..."
+
+#: Site-Behavior-Auditor.php:5242
+msgid "全部威胁 IP"
+msgstr "All Threat IPs"
+
+#: Site-Behavior-Auditor.php:5243
+msgid "仅看已永久封禁"
+msgstr "Permanently Banned Only"
+
+#: Site-Behavior-Auditor.php:5264
+msgid "◀ 上一页"
+msgstr "◀ Prev"
+
+#: Site-Behavior-Auditor.php:5266
+msgid "下一页 ▶"
+msgstr "Next ▶"
+
+#: Site-Behavior-Auditor.php:5269
+msgid "页码"
+msgstr "Page"
+
+#: Site-Behavior-Auditor.php:5270
+msgid "跳转"
+msgstr "Go"
+
+#: Site-Behavior-Auditor.php:5277
+msgid "⏳ 登录锁定与临时封禁管理"
+msgstr "⏳ Login Locks & Temp Bans"
+
+#: Site-Behavior-Auditor.php:5279
+msgid "输入 IP 清除全部封禁..."
+msgstr "Enter IP to clear all blocks..."
+
+#: Site-Behavior-Auditor.php:5280
+msgid "一键全解封"
+msgstr "Clear All Blocks"
+
+#: Site-Behavior-Auditor.php:5288
+msgid "🚫 永久封禁名单"
+msgstr "🚫 Permanent Ban List"
+
+#: Site-Behavior-Auditor.php:5290
+msgid "输入 IP 或 CIDR (如 1.2.3.4/24)"
+msgstr "Enter IP or CIDR (e.g. 1.2.3.4/24)"
+
+#: Site-Behavior-Auditor.php:5291
+msgid "添加永久封禁"
+msgstr "Add Permanent Ban"
+
+#: Site-Behavior-Auditor.php:5302
+msgid "加载失败"
+msgstr "Load Failed"
+
+#: Site-Behavior-Auditor.php:5303 Site-Behavior-Auditor.php:6426
+msgid "未知错误"
+msgstr "Unknown Error"
+
+#: Site-Behavior-Auditor.php:5304
+msgid "网络错误，请刷新页面重试"
+msgstr "Network error. Please refresh and try again."
+
+#: Site-Behavior-Auditor.php:5305
+msgid "确定要永久封禁该 IP/网段吗？"
+msgstr "Are you sure you want to permanently ban this IP/CIDR?"
+
+#: Site-Behavior-Auditor.php:5306
+msgid "确定要解除该 IP 的封禁吗？"
+msgstr "Are you sure you want to unban this IP?"
+
+#: Site-Behavior-Auditor.php:5307
+msgid "确定要清除该 IP 的全部临时封禁、永久封禁与登录锁定吗？"
+msgstr "Clear all temp bans, permanent bans, and login locks for this IP?"
+
+#: Site-Behavior-Auditor.php:5308
+msgid "封禁中..."
+msgstr "Banning..."
+
+#: Site-Behavior-Auditor.php:5309
+msgid "解封中..."
+msgstr "Unbanning..."
+
+#: Site-Behavior-Auditor.php:5311
+msgid "解封请求失败"
+msgstr "Unban request failed."
+
+#: Site-Behavior-Auditor.php:5312
+msgid "同步请求失败"
+msgstr "Sync request failed."
+
+#: Site-Behavior-Auditor.php:5313
+msgid "同步中..."
+msgstr "Syncing..."
+
+#: Site-Behavior-Auditor.php:5315
+msgid "请输入有效的 IP 或 CIDR 地址"
+msgstr "Please enter a valid IP or CIDR address."
+
+#: Site-Behavior-Auditor.php:5467
+msgid "🛠️ SBA 防御设置"
+msgstr "🛠️ SBA Security Config"
+
+#: Site-Behavior-Auditor.php:5470
+msgid "📖 核心功能配置指南"
+msgstr "📖 Core Feature Guide"
+
+#: Site-Behavior-Auditor.php:5471
+msgid "1. <b>百万级缓存架构：</b>自动优先使用 Redis/Memcached 对象缓存或 PHP APCu，将 PV/轨迹/限流/拦截全部留存内存并在请求结束（fastcgi_finish_request）或每 5 分钟异步多行批量落库，正常访客 0 数据库写入。"
+msgstr "1. <b>Million-Scale Caching:</b> Automatically prioritizes Redis/Memcached or PHP APCu to keep PV, tracks, rate limits, and block queues in RAM, flushing asynchronously via multi-row batch SQL on shutdown (fastcgi_finish_request) or every 5 min — 0 DB writes for normal visitors."
+
+#: Site-Behavior-Auditor.php:5472
+msgid "2. <b>入口保护：</b>启用登录入口物理封锁后，请在侧边栏（自定义 HTML / 文本小工具或页面）放置短代码："
+msgstr "2. <b>Entrance Protection:</b> After enabling physical login lock, place this shortcode in a sidebar (Custom HTML / Text widget) or page:"
+
+#: Site-Behavior-Auditor.php:5473 Site-Behavior-Auditor.php:5475
+msgid "点击复制"
+msgstr "Click to copy"
+
+#: Site-Behavior-Auditor.php:5474
+msgid "统计卡片短代码："
+msgstr "Stats card shortcode:"
+
+#: Site-Behavior-Auditor.php:5477
+msgid "3. <b>IP 信任来源：</b>请查看下方实时检测的请求头，根据 CDN/反代环境准确选择，切勿随意放开不使用的代理头以防 IP 伪造。"
+msgstr "3. <b>IP Trust Source:</b> Inspect the live detected headers below and choose the exact option matching your CDN/reverse proxy to prevent IP spoofing."
+
+#: Site-Behavior-Auditor.php:5478
+msgid "4. <b>AJAX 静态缓存补丁：</b>若站点开启了全站静态缓存（如 Nginx 缓存、WP Rocket、Cloudflare APO），开启后可同时准确记录 PV、UV 与访客轨迹，且自动去重。"
+msgstr "4. <b>AJAX Static Cache Patch:</b> Enable if using full-page caching (Nginx cache, WP Rocket, Cloudflare APO) to accurately log PV, UV, and visitor tracks with automatic deduplication."
+
+#: Site-Behavior-Auditor.php:5486
+msgid "✅ 信任通道与白名单"
+msgstr "✅ Trust Channels & Whitelist"
+
+#: Site-Behavior-Auditor.php:5489
+msgid "用户名白名单"
+msgstr "Username Whitelist"
+
+#: Site-Behavior-Auditor.php:5492
+msgid "多个用户名用逗号分隔。登录这些用户时自动信任，豁免所有拦截。"
+msgstr "Comma-separated usernames. These logged-in users are automatically trusted and exempt from all blocks."
+
+#: Site-Behavior-Auditor.php:5496
+msgid "应急密钥"
+msgstr "Emergency Key"
+
+#: Site-Behavior-Auditor.php:5499
+msgid "建议 16 位以上随机字符"
+msgstr "Recommended 16+ random characters"
+
+#: Site-Behavior-Auditor.php:5500
+msgid "🎲 生成随机密钥"
+msgstr "🎲 Generate Key"
+
+#: Site-Behavior-Auditor.php:5506
+msgid "一键解封加白链接："
+msgstr "One-click unblock & whitelist URL:"
+
+#: Site-Behavior-Auditor.php:5509
+msgid "保存后访问 域名/?sba_key=密钥 可立即将当前 IP 加入白名单并解除封禁。"
+msgstr "After saving, visit domain/?sba_key=KEY to immediately whitelist your IP and lift all blocks."
+
+#: Site-Behavior-Auditor.php:5515
+msgid "内网 / Docker 保护"
+msgstr "Internal / Docker Protection"
+
+#: Site-Behavior-Auditor.php:5517
+msgid "自动信任本机与 Docker/K8s 内网 IP（172.16.0.0/12、10.0.0.0/8、192.168.0.0/16、127.0.0.1 等）"
+msgstr "Automatically trust localhost & Docker/K8s internal IPs (172.16.0.0/12, 10.0.0.0/8, 192.168.0.0/16, 127.0.0.1, etc.)"
+
+#: Site-Behavior-Auditor.php:5518
+msgid "强烈建议开启：避免容器健康检查（curl/wget）、Nginx 内部回源或 WP-Cron 回环请求（172.x.x.x）触发 WAF 误拦截或被拉入黑名单。若站点位于反代之后，同时请在右侧正确选择「IP 信任来源」。"
+msgstr "Strongly recommended: prevents container healthchecks (curl/wget), Nginx internal upstream, or WP-Cron loopback (172.x.x.x) from false WAF blocks. If behind a reverse proxy, also set the correct IP Trust Source on the right."
+
+#: Site-Behavior-Auditor.php:5522
+msgid "IP / CIDR 白名单"
+msgstr "IP / CIDR Whitelist"
+
+#: Site-Behavior-Auditor.php:5526
+msgid "➕ 将当前 IP (%s) 加入白名单"
+msgstr "➕ Whitelist Current IP (%s)"
+
+#: Site-Behavior-Auditor.php:5527
+msgid "每行一个 IP 或 CIDR 网段，支持 IPv4 和 IPv6。"
+msgstr "One IP or CIDR per line. Supports IPv4 and IPv6."
+
+#: Site-Behavior-Auditor.php:5535
+msgid "🔒 出站安全（SSRF 防御）"
+msgstr "🔒 Outbound Security (SSRF)"
+
+#: Site-Behavior-Auditor.php:5538
+msgid "DNS Rebinding 防护"
+msgstr "DNS Rebinding Protection"
+
+#: Site-Behavior-Auditor.php:5540
+msgid "启用 cURL CURLOPT_RESOLVE 强制 IP 绑定（兼容 HTTPS/SNI/TLS 证书校验）"
+msgstr "Enable cURL CURLOPT_RESOLVE IP pinning (compatible with HTTPS/SNI/TLS verification)"
+
+#: Site-Behavior-Auditor.php:5544
+msgid "出站 IP 白名单"
+msgstr "Outbound Whitelist"
+
+#: Site-Behavior-Auditor.php:5545
+msgid ""
+"192.168.1.100\n"
+"10.0.0.0/8"
+msgstr ""
+"192.168.1.100\n"
+"10.0.0.0/8"
+
+#: Site-Behavior-Auditor.php:5548
+msgid "额外黑名单 (CIDR)"
+msgstr "Extra Blacklist (CIDR)"
+
+#: Site-Behavior-Auditor.php:5556
+msgid "🚫 防御策略与入口控制"
+msgstr "🚫 Defense Policies & Entrance Control"
+
+#: Site-Behavior-Auditor.php:5559
+msgid "入口物理封锁"
+msgstr "Physical Entrance Lock"
+
+#: Site-Behavior-Auditor.php:5561
+msgid "封锁未授权访问 wp-login.php 和 wp-admin 目录（推荐，请先部署 [sba_login_box]）"
+msgstr "Block unauthorized access to wp-login.php and wp-admin (recommended; deploy [sba_login_box] first)"
+
+#: Site-Behavior-Auditor.php:5563
+msgid "可选：放置 [sba_login_box] 的页面地址（如 https://你的域名/login/）"
+msgstr "Optional: URL of page hosting [sba_login_box] (e.g. https://yourdomain.com/login/)"
+
+#: Site-Behavior-Auditor.php:5564
+msgid "填写后可自动接管站内登录引导及密码重置完成后的“登录”跳转，避免跳向被封锁的 wp-login.php。"
+msgstr "Automatically redirects site login prompts and post-reset login links here instead of the locked wp-login.php."
+
+#: Site-Behavior-Auditor.php:5569
+msgid "REST API 防护"
+msgstr "REST API Protection"
+
+#: Site-Behavior-Auditor.php:5571
+msgid "限制未登录访客访问敏感 /wp/v2/ REST API 端点"
+msgstr "Restrict anonymous visitors from accessing sensitive /wp/v2/ REST API endpoints"
+
+#: Site-Behavior-Auditor.php:5573
+msgid "放行命名空间（逗号分隔），如：contact-form-7, wc"
+msgstr "Allowed namespaces (comma-separated), e.g.: contact-form-7, wc"
+
+#: Site-Behavior-Auditor.php:5574
+msgid "若使用了 Contact Form 7、WooCommerce 等需匿名调用 REST 的插件，可在此添加命名空间白名单。"
+msgstr "Whitelist namespaces here for plugins like Contact Form 7 or WooCommerce that require public REST access."
+
+#: Site-Behavior-Auditor.php:5579
+msgid "CC 封禁阈值"
+msgstr "CC Ban Threshold"
+
+#: Site-Behavior-Auditor.php:5581
+msgid "次/分"
+msgstr "Req/Min"
+
+#: Site-Behavior-Auditor.php:5582
+msgid "单 IP 每分钟请求超过此值自动拦截（0 为关闭）。采用精确固定分钟窗口，不再误伤慢速正常浏览。"
+msgstr "Auto-block IPs exceeding this requests/min limit (0 to disable). Uses an exact fixed 1-minute window to avoid false positives."
+
+#: Site-Behavior-Auditor.php:5586
+msgid "惯犯自动永久封禁"
+msgstr "Auto Permanent Ban"
+
+#: Site-Behavior-Auditor.php:5588
+msgid "次累计拦截（0 为关闭）"
+msgstr "cumulative blocks (0 to disable)"
+
+#: Site-Behavior-Auditor.php:5589
+msgid "建议设为 50~200：单 IP 恶意探测累计达标后自动拉黑并在最早期拦截，节省数据库和 CPU 消耗（自动豁免白名单与 Cloudflare 官方节点）。"
+msgstr "Recommended 50–200: automatically permanently ban repeat offenders at the earliest hook to save CPU & DB (exempts whitelisted, internal, and Cloudflare IPs)."
+
+#: Site-Behavior-Auditor.php:5593
+msgid "日志保留天数"
+msgstr "Log Retention Days"
+
+#: Site-Behavior-Auditor.php:5595
+msgid "天（7 ~ 180）"
+msgstr "days (7 – 180)"
+
+#: Site-Behavior-Auditor.php:5596
+msgid "每日定时任务自动清理超过该天数的历史轨迹与拦截日志，防止数据库无限膨胀。"
+msgstr "Daily cron automatically purges tracks and block logs older than this to prevent database bloat."
+
+#: Site-Behavior-Auditor.php:5600
+msgid "封禁邮件告警"
+msgstr "Ban Alert Email"
+
+#: Site-Behavior-Auditor.php:5602
+msgid "登录连续失败触发 24h 封禁时发送邮件提醒站长（内置每小时最多 5 封节流，防止撞库引发邮件风暴）"
+msgstr "Email admin when consecutive login failures trigger a 24h ban (throttled to max 5 emails/hour to prevent storms)"
+
+#: Site-Behavior-Auditor.php:5606
+msgid "IP 信任来源"
+msgstr "IP Trust Source"
+
+#: Site-Behavior-Auditor.php:5609
+msgid "REMOTE_ADDR (标准直连)"
+msgstr "REMOTE_ADDR (Direct)"
+
+#: Site-Behavior-Auditor.php:5610
+msgid "Cloudflare (CF-Connecting-IP)"
+msgstr "Cloudflare (CF-Connecting-IP)"
+
+#: Site-Behavior-Auditor.php:5611
+msgid "Nginx 转发 (X-Real-IP)"
+msgstr "Nginx Proxy (X-Real-IP)"
+
+#: Site-Behavior-Auditor.php:5612
+msgid "标准代理 (X-Forwarded-For)"
+msgstr "Standard Proxy (X-Forwarded-For)"
+
+#: Site-Behavior-Auditor.php:5615
+msgid "当前最终识别 IP："
+msgstr "Detected Effective IP: "
+
+#: Site-Behavior-Auditor.php:5616
+msgid "内网 IP，请切换代理头"
+msgstr "Internal IP — check proxy header"
+
+#: Site-Behavior-Auditor.php:5616
+msgid "公网有效"
+msgstr "Valid Public IP"
+
+#: Site-Behavior-Auditor.php:5627
+msgid "缓存运行模式"
+msgstr "Cache Engine Mode"
+
+#: Site-Behavior-Auditor.php:5630
+msgid "自动检测（推荐：Redis/Memcached → APCu → /dev/shm → 降级）"
+msgstr "Auto-Detect (Recommended: Redis/Memcached → APCu → /dev/shm → Fallback)"
+
+#: Site-Behavior-Auditor.php:5631
+msgid "强制直写兼容模式（关闭内存缓冲，仅在异常对象缓存或调试时使用）"
+msgstr "Force Direct-Write Mode (Disable RAM buffers; for troubleshooting only)"
+
+#: Site-Behavior-Auditor.php:5633
+msgid "默认自动识别环境，无需手动开关 Redis。即使未安装 Redis，Linux/Docker 仍可自动利用 APCu 或 /dev/shm 内存限流，且定时自动清理过期临时缓存防止 wp_options 膨胀。"
+msgstr "Auto-detects your environment — no manual Redis toggle needed. Even without Redis, Linux/Docker automatically uses APCu or /dev/shm RAM rate-limiting and purges expired transients to prevent wp_options bloat."
+
+#: Site-Behavior-Auditor.php:5637
+msgid "AJAX 异步统计"
+msgstr "AJAX Async Stats"
+
+#: Site-Behavior-Auditor.php:5638
+msgid "启用异步统计（解决全站静态 HTML 缓存导致的 PV/UV/轨迹丢失，且不在静态页输出 Set-Cookie）"
+msgstr "Enable async tracking (fixes PV/UV/track loss under full-page HTML caching without emitting Set-Cookie on cached pages)"
+
+#: Site-Behavior-Auditor.php:5641
+msgid "追加拦截路径"
+msgstr "Evil Paths"
+
+#: Site-Behavior-Auditor.php:5645
+msgid "爬虫特征正则"
+msgstr "Crawler Regex"
+
+#: Site-Behavior-Auditor.php:5649
+msgid "高级策略"
+msgstr "Advanced Policy"
+
+#: Site-Behavior-Auditor.php:5650
+msgid "启用 Cookie 身份校验（无状态脚本限流减半）"
+msgstr "Enable Cookie verification (halves rate limit for stateless scripts)"
+
+#: Site-Behavior-Auditor.php:5653
+msgid "拦截重定向"
+msgstr "Block Redirect URL"
+
+#: Site-Behavior-Auditor.php:5655
+msgid "留空则返回 403 页面；填写外站地址如 https://example.com"
+msgstr "Leave empty for 403 page, or enter an external URL like https://example.com"
+
+#: Site-Behavior-Auditor.php:5659
+msgid "卸载数据策略"
+msgstr "Uninstall Data Policy"
+
+#: Site-Behavior-Auditor.php:5661
+msgid "删除插件时彻底清空所有 SBA 数据表、配置项与临时文件（默认关闭以防重装误丢数据）"
+msgstr "Permanently delete all SBA tables, options, and temp files on plugin deletion (off by default to protect data during reinstall)"
+
+#: Site-Behavior-Auditor.php:5668
+msgid "💾 保存全部设置"
+msgstr "💾 Save All Settings"
+
+#: Site-Behavior-Auditor.php:5672
+msgid "📁 IP 归属地库 (ip2region xdb) 分片上传"
+msgstr "📁 IP Database (ip2region xdb) Chunk Upload"
+
+#: Site-Behavior-Auditor.php:5673
+msgid "IPv4 库"
+msgstr "IPv4 Library"
+
+#: Site-Behavior-Auditor.php:5673
+msgid "IPv6 库"
+msgstr "IPv6 Library"
+
+#: Site-Behavior-Auditor.php:5681
+msgid "已上传"
+msgstr "Uploaded"
+
+#: Site-Behavior-Auditor.php:5682
+msgid "删除"
+msgstr "Delete"
+
+#: Site-Behavior-Auditor.php:5684
+msgid "未上传"
+msgstr "Not Uploaded"
+
+#: Site-Behavior-Auditor.php:5689
+msgid "上传"
+msgstr "Upload"
+
+#: Site-Behavior-Auditor.php:5690
+msgid "取消上传"
+msgstr "Cancel"
+
+#: Site-Behavior-Auditor.php:5715
+msgid "已复制到剪贴板"
+msgstr "Copied to clipboard"
+
+#: Site-Behavior-Auditor.php:5741
+msgid "新链接预览（请点击底部“保存全部设置”生效）："
+msgstr "New URL preview (click \"Save All Settings\" below to apply):"
+
+#: Site-Behavior-Auditor.php:5744
+msgid "已生成强随机应急密钥，记得点击底部保存设置"
+msgstr "Generated strong random emergency key — remember to save settings below."
+
+#: Site-Behavior-Auditor.php:5756 Site-Behavior-Auditor.php:5781
+msgid "操作失败"
+msgstr "Operation failed"
+
+#: Site-Behavior-Auditor.php:5760 Site-Behavior-Auditor.php:5784 Site-Behavior-Auditor.php:5803 Site-Behavior-Auditor.php:5940
+msgid "网络错误"
+msgstr "Network Error"
+
+#: Site-Behavior-Auditor.php:5768
+msgid "确定要删除该 IP 归属地数据库文件吗？"
+msgstr "Are you sure you want to delete this IP database file?"
+
+#: Site-Behavior-Auditor.php:5771
+msgid "删除失败"
+msgstr "Delete failed"
+
+#: Site-Behavior-Auditor.php:5791
+msgid "确定要按当前“日志保留天数”立即清理过期日志吗？"
+msgstr "Purge expired logs now using the current retention days setting?"
+
+#: Site-Behavior-Auditor.php:5799
+msgid "清理失败"
+msgstr "Cleanup failed"
+
+#: Site-Behavior-Auditor.php:5819
+msgid "配置已导出（已自动脱敏应急密钥与 SMTP 密码）"
+msgstr "Config exported (emergency key & SMTP password redacted)."
+
+#: Site-Behavior-Auditor.php:5821
+msgid "导出失败"
+msgstr "Export failed"
+
+#: Site-Behavior-Auditor.php:5835
+msgid "确定要导入此配置文件并覆盖当前防御规则与封禁名单吗？（原有应急密钥将被安全保留）"
+msgstr "Import this config and overwrite current rules & ban list? (Your existing emergency key will be preserved.)"
+
+#: Site-Behavior-Auditor.php:5841
+msgid "导入失败"
+msgstr "Import failed"
+
+#: Site-Behavior-Auditor.php:5860
+msgid "强制直写兼容模式（已手动关闭内存缓冲）"
+msgstr "Force Direct-Write Mode (RAM buffer disabled)"
+
+#: Site-Behavior-Auditor.php:5862
+msgid "Redis/Memcached（百万级最佳）"
+msgstr "Redis/Memcached (Best for 1M+ PV)"
+
+#: Site-Behavior-Auditor.php:5864
+msgid "PHP APCu（单机高速内存）"
+msgstr "PHP APCu (Single-Node RAM)"
+
+#: Site-Behavior-Auditor.php:5866
+msgid "Linux /dev/shm 内存限流 + 直写（百万级建议开 Redis/APCu）"
+msgstr "Linux /dev/shm RAM Rate-Limit + Direct DB (Enable Redis/APCu for 1M+ PV)"
+
+#: Site-Behavior-Auditor.php:5868
+msgid "纯数据库降级模式（中大流量建议启用 Redis 或 APCu）"
+msgstr "Pure DB Fallback (Enable Redis or APCu for high traffic)"
+
+#: Site-Behavior-Auditor.php:5872
+msgid "访客轨迹表"
+msgstr "Visitor Tracks Table"
+
+#: Site-Behavior-Auditor.php:5873
+msgid "拦截日志表"
+msgstr "Blocked Logs Table"
+
+#: Site-Behavior-Auditor.php:5874
+msgid "威胁汇总表"
+msgstr "Threat Summary Table"
+
+#: Site-Behavior-Auditor.php:5875
+msgid "登录失败表"
+msgstr "Login Failures Table"
+
+#: Site-Behavior-Auditor.php:5894
+msgid "⚙️ 服务器环境检测"
+msgstr "⚙️ Server Environment"
+
+#: Site-Behavior-Auditor.php:5896
+msgid "PHP 版本"
+msgstr "PHP Version"
+
+#: Site-Behavior-Auditor.php:5900
+msgid "秒"
+msgstr "s"
+
+#: Site-Behavior-Auditor.php:5901
+msgid "已启用"
+msgstr "Enabled"
+
+#: Site-Behavior-Auditor.php:5901
+msgid "未启用"
+msgstr "Disabled"
+
+#: Site-Behavior-Auditor.php:5902
+msgid "IP 库目录可写"
+msgstr "IP Data Dir Writable"
+
+#: Site-Behavior-Auditor.php:5902
+msgid "正常"
+msgstr "OK"
+
+#: Site-Behavior-Auditor.php:5902
+msgid "不可写"
+msgstr "Not Writable"
+
+#: Site-Behavior-Auditor.php:5903
+msgid "ip2region 类库"
+msgstr "ip2region Library"
+
+#: Site-Behavior-Auditor.php:5903
+msgid "官方版 (v4+v6)"
+msgstr "Official (v4+v6)"
+
+#: Site-Behavior-Auditor.php:5903
+msgid "降级版 (仅v4)"
+msgstr "Fallback (v4 only)"
+
+#: Site-Behavior-Auditor.php:5904
+msgid "内存缓存引擎"
+msgstr "RAM Cache Engine"
+
+#: Site-Behavior-Auditor.php:5909
+msgid "📦 数据库维护与配置备份"
+msgstr "📦 DB Maintenance & Config Backup"
+
+#: Site-Behavior-Auditor.php:5914
+msgid "行"
+msgstr "rows"
+
+#: Site-Behavior-Auditor.php:5919
+msgid "⚡ 强制刷写缓冲入库"
+msgstr "⚡ Force Flush Buffers to DB"
+
+#: Site-Behavior-Auditor.php:5920
+msgid "🧹 立即清理过期日志"
+msgstr "🧹 Purge Expired Logs Now"
+
+#: Site-Behavior-Auditor.php:5923
+msgid "📤 导出配置 JSON"
+msgstr "📤 Export Config JSON"
+
+#: Site-Behavior-Auditor.php:5924
+msgid "📥 导入配置 JSON"
+msgstr "📥 Import Config JSON"
+
+#: Site-Behavior-Auditor.php:5927
+msgid "导出的 JSON 含防御规则与永久封禁名单，自动脱敏不包含应急密钥及 SMTP 密码，便于多站点迁移或重装恢复。"
+msgstr "Exported JSON includes security rules and permanent ban list with emergency key and SMTP password automatically redacted for safe migration."
+
+#: Site-Behavior-Auditor.php:5937
+msgid "网络良好，分片大小提升至"
+msgstr "Network good, chunk size increased to"
+
+#: Site-Behavior-Auditor.php:5938
+msgid "上传失败"
+msgstr "Upload Failed"
+
+#: Site-Behavior-Auditor.php:5939
+msgid "单片过大，已自动降级分片大小并重新切分："
+msgstr "Chunk too large; reduced chunk size and re-splitting to: "
+
+#: Site-Behavior-Auditor.php:5941
+msgid "上传超时"
+msgstr "Upload Timeout"
+
+#: Site-Behavior-Auditor.php:5942
+msgid "区间"
+msgstr "Range"
+
+#: Site-Behavior-Auditor.php:5943
+msgid "上传失败，秒后重试："
+msgstr "upload failed, retrying in:"
+
+#: Site-Behavior-Auditor.php:5944
+msgid "查询上传进度失败"
+msgstr "Failed to query upload status"
+
+#: Site-Behavior-Auditor.php:5945
+msgid "中断请求失败"
+msgstr "Failed to interrupt"
+
+#: Site-Behavior-Auditor.php:5946
+msgid "准备上传，当前分片大小"
+msgstr "Preparing upload, current chunk size"
+
+#: Site-Behavior-Auditor.php:5947
+msgid "剩余区间数："
+msgstr "Remaining intervals: "
+
+#: Site-Behavior-Auditor.php:5948
+msgid "上传并校验成功，正在刷新页面..."
+msgstr "Upload and verification succeeded. Refreshing..."
+
+#: Site-Behavior-Auditor.php:5949
+msgid "上传成功"
+msgstr "Upload Successful"
+
+#: Site-Behavior-Auditor.php:5950
+msgid "上传未完全完成，请重试"
+msgstr "Upload incomplete. Please retry."
+
+#: Site-Behavior-Auditor.php:5951
+msgid "请先选择文件"
+msgstr "Please select a file first."
+
+#: Site-Behavior-Auditor.php:5952
+msgid "只允许上传 .xdb 格式的文件"
+msgstr "Only .xdb files are allowed."
+
+#: Site-Behavior-Auditor.php:5953
+msgid "文件内容为空，无法上传"
+msgstr "File is empty and cannot be uploaded."
+
+#: Site-Behavior-Auditor.php:5954
+msgid "确定要中断上传并清理已上传的临时分片吗？"
+msgstr "Cancel upload and remove temporary chunks?"
+
+#: Site-Behavior-Auditor.php:5955
+msgid "正在中断并清理临时文件..."
+msgstr "Interrupting and cleaning temp files..."
+
+#: Site-Behavior-Auditor.php:5956
+msgid "已中断上传，临时文件已清理"
+msgstr "Upload cancelled and temp files cleaned."
+
+#: Site-Behavior-Auditor.php:6185
+msgid "无效的库类型"
+msgstr "Invalid database type."
+
+#: Site-Behavior-Auditor.php:6189
+msgid "文件删除失败，请检查目录权限"
+msgstr "Failed to delete file. Check directory permissions."
+
+#: Site-Behavior-Auditor.php:6197 Site-Behavior-Auditor.php:6322 Site-Behavior-Auditor.php:6344
+msgid "权限或安全令牌无效"
+msgstr "Invalid permission or security nonce."
+
+#: Site-Behavior-Auditor.php:6207
+msgid "无效的数据库类型"
+msgstr "Invalid database type."
+
+#: Site-Behavior-Auditor.php:6210
+msgid "仅支持 .xdb 格式文件"
+msgstr "Only .xdb files are supported."
+
+#: Site-Behavior-Auditor.php:6213
+msgid "无效的分片区间参数"
+msgstr "Invalid chunk range parameters."
+
+#: Site-Behavior-Auditor.php:6216
+msgid "分片文件接收异常，请重试"
+msgstr "Failed to receive file chunk. Please retry."
+
+#: Site-Behavior-Auditor.php:6219
+msgid "分片字节大小与声明区间不匹配"
+msgstr "Chunk byte size does not match declared range."
+
+#: Site-Behavior-Auditor.php:6224
+msgid "无法创建临时上传目录，请检查 wp-content/uploads 写入权限"
+msgstr "Cannot create temp upload dir. Check wp-content/uploads write permissions."
+
+#: Site-Behavior-Auditor.php:6230
+msgid "分片写入磁盘失败"
+msgstr "Failed to write chunk to disk."
+
+#: Site-Behavior-Auditor.php:6247
+msgid "无法创建合并临时文件"
+msgstr "Cannot create temporary merge file."
+
+#: Site-Behavior-Auditor.php:6267
+msgid "分片合并失败，部分分片丢失，请重新上传"
+msgstr "Chunk merge failed; some chunks are missing. Please re-upload."
+
+#: Site-Behavior-Auditor.php:6275
+msgid "XDB 文件校验失败：%s"
+msgstr "XDB verification failed: %s"
+
+#: Site-Behavior-Auditor.php:6285
+msgid "文件类型不匹配：您正在上传 %s 库，但该文件实际为 %s 库。"
+msgstr "File type mismatch: uploading %s DB, but file is actually %s."
+
+#: Site-Behavior-Auditor.php:6292
+msgid "无法识别的 XDB 文件头："
+msgstr "Unrecognized XDB header: "
+
+#: Site-Behavior-Auditor.php:6301
+msgid "替换目标数据库文件失败，请检查文件权限"
+msgstr "Failed to replace target DB file. Check file permissions."
+
+#: Site-Behavior-Auditor.php:6314
+msgid "上传并合并完成"
+msgstr "Upload and merge complete"
+
+#: Site-Behavior-Auditor.php:6317
+msgid "分片接收成功"
+msgstr "Chunk received."
+
+#: Site-Behavior-Auditor.php:6401
+msgid "SMTP 设置已保存。"
+msgstr "SMTP settings saved."
+
+#: Site-Behavior-Auditor.php:6418
+msgid "SMTP 测试邮件 - %s"
+msgstr "SMTP Test Mail - %s"
+
+#: Site-Behavior-Auditor.php:6419
+msgid "这是一封测试邮件，确认您的 SMTP 配置正确。"
+msgstr "This is a test mail to confirm SMTP settings."
+
+#: Site-Behavior-Auditor.php:6424
+msgid "测试邮件已发送到 %s，请检查收件箱。"
+msgstr "Test mail sent to %s. Please check."
+
+#: Site-Behavior-Auditor.php:6427
+msgid "测试邮件发送失败：%s"
+msgstr "Test mail failed: %s"
+
+#: Site-Behavior-Auditor.php:6430
+msgid "请输入有效的测试邮箱地址。"
+msgstr "Please enter a valid test email."
+
+#: Site-Behavior-Auditor.php:6437
+msgid "📧 SMTP 邮件设置"
+msgstr "📧 SMTP Mail Settings"
+
+#: Site-Behavior-Auditor.php:6440
+msgid "服务器参数"
+msgstr "Server Settings"
+
+#: Site-Behavior-Auditor.php:6445
+msgid "SMTP 主机"
+msgstr "SMTP Host"
+
+#: Site-Behavior-Auditor.php:6449
+msgid "端口"
+msgstr "Port"
+
+#: Site-Behavior-Auditor.php:6450
+msgid "常用：587 (TLS) 或 465 (SSL)"
+msgstr "Commonly 587 (TLS) or 465 (SSL)"
+
+#: Site-Behavior-Auditor.php:6453
+msgid "加密方式"
+msgstr "Encryption"
+
+#: Site-Behavior-Auditor.php:6456
+msgid "无"
+msgstr "None"
+
+#: Site-Behavior-Auditor.php:6463
+msgid "启用认证"
+msgstr "Enable Auth"
+
+#: Site-Behavior-Auditor.php:6464
+msgid "通常需要勾选"
+msgstr "Usually required"
+
+#: Site-Behavior-Auditor.php:6471
+msgid "密码 / 授权码"
+msgstr "Password / App Password"
+
+#: Site-Behavior-Auditor.php:6473
+msgid "已安全保存，留空则保持不变"
+msgstr "Saved securely — leave blank to keep unchanged"
+
+#: Site-Behavior-Auditor.php:6473
+msgid "请输入 SMTP 密码或应用专用授权码"
+msgstr "Enter SMTP password or app-specific password"
+
+#: Site-Behavior-Auditor.php:6475
+msgid "清空已保存的密码"
+msgstr "Clear saved password"
+
+#: Site-Behavior-Auditor.php:6480
+msgid "发件人邮箱"
+msgstr "From Email"
+
+#: Site-Behavior-Auditor.php:6481
+msgid "留空则使用 WordPress 默认"
+msgstr "Leave empty for WP default"
+
+#: Site-Behavior-Auditor.php:6484
+msgid "发件人名称"
+msgstr "From Name"
+
+#: Site-Behavior-Auditor.php:6485
+msgid "例如：网站名称"
+msgstr "e.g., Site Name"
+
+#: Site-Behavior-Auditor.php:6488
+msgid "保存设置"
+msgstr "Save Settings"
+
+#: Site-Behavior-Auditor.php:6493
+msgid "📨 测试邮件发送"
+msgstr "📨 Send Test Email"
+
+#: Site-Behavior-Auditor.php:6494
+msgid "保存左侧配置后，发送一封测试邮件以验证连通性（含 15 秒超时保护）。"
+msgstr "After saving settings on the left, send a test email to verify connectivity (15s timeout protection)."
+
+#: Site-Behavior-Auditor.php:6499
+msgid "接收测试邮箱"
+msgstr "Receiver Email"
+
+#: Site-Behavior-Auditor.php:6503
+msgid "发送测试邮件"
+msgstr "Send Test Email"
+
+#: Site-Behavior-Auditor.php:6566
+msgid "当前在线"
+msgstr "Online Now"
+
+#: Site-Behavior-Auditor.php:6567
+msgid "今日访客"
+msgstr "Today Visitors"
+
+#: Site-Behavior-Auditor.php:6568
+msgid "今日浏览"
+msgstr "Today PV"
+
+#: Site-Behavior-Auditor.php:6598
+msgid "🛡️ SBA 系统安全限制：仅允许 HTTP/HTTPS 协议。"
+msgstr "🛡️ SBA Security: Only HTTP/HTTPS allowed."
+
+#: Site-Behavior-Auditor.php:6629
+msgid "🛡️ SBA 系统安全限制：目标主机无法解析。"
+msgstr "🛡️ SBA Security: Target host could not be resolved."
+
+#: Site-Behavior-Auditor.php:6659
+msgid "🛡️ SBA 系统安全限制：禁止访问内部网络资源。"
+msgstr "🛡️ SBA Security: Internal network access prohibited."
+
+#: Site-Behavior-Auditor.php:6746
+msgid "✅ 您的 IP 已成功加入白名单，所有拦截已解除。"
+msgstr "✅ Your IP has been whitelisted and all blocks lifted."
